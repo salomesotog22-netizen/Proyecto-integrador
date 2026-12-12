@@ -1,0 +1,916 @@
+date,weekday,post_category,post_title,content_type,platform,impressions,reactions,comments,shares_reposts,new_followers_day,account_engagements_day
+2024-01-02,Tuesday,Storytelling,Order in the Chaos,Copy,LinkedIn,1615,20,15,0,,
+2024-01-03,Wednesday,News,Flat Files Update,Copy + Image,LinkedIn,34125,277,57,23,,
+2024-01-04,Thursday,,Download Category specific Flat Files,Copy + Scribe,LinkedIn,8209,99,25,5,,
+2024-01-04,Thursday,News,Brand Tailored promotions in more Marketplaces,Copy,LinkedIn,2300,16,7,1,,
+2024-01-05,Friday,Opinion Post,Inventory Loader File changes,Copy + Image,LinkedIn,5561,63,15,7,,
+2024-01-08,Monday,Opinion Post,Differences Old Vs New Flat File,Copy + Carrousel,LinkedIn,11429,119,86,14,,
+2024-01-08,Monday,Opinion Post,Differences Old Vs New Flat File,Copy + Carrousel,Instagram,275,11,1,0,,
+2024-01-09,Tuesday,Other,Low-inventory-level fee,Copy,LinkedIn,2332,20,2,1,,
+2024-01-10,Wednesday,,Cosas que ya no tan importantes este año,Copy,LinkedIn,1521,18,3,0,,
+2024-01-11,Thursday,,Masterclass Announcement,Copy + Vane´s photo,LinkedIn,4364,39,12,5,20,55
+2024-01-11,Thursday,,Vine Voice,Copy,LinkedIn,1087,13,0,0,20,55
+2024-01-12,Friday,Whitepaper,Fees update 2024,Copy + Whitepaper,LinkedIn,945,12,1,0,28,82
+2024-01-15,Monday,,Masterclass Announcement,Reel,Instagram,1042,51,2,6,23,18
+2024-01-15,Monday,,Amazon flat file hater?,Copy,LinkedIn,1760,20,5,0,23,18
+2024-01-16,Tuesday,News,Documents update,Copy,LinkedIn,1905,18,2,1,26,39
+2024-01-17,Wednesday,News,FBA shipments - Automatic closure policy,Copy,LinkedIn,2781,40,12,1,23,45
+2024-01-17,Wednesday,Announcement,Amazon Fee Stack w/C6,Copy + Webinar image,LinkedIn,1216,13,0,2,23,45
+2024-01-18,Thursday,News,Reduce Customer Returns recommendation,Copy,LinkedIn,2279,20,6,2,19,55
+2024-01-19,Friday,,Are you quitting on Flat Files too?,Copy,LinkedIn,1060,7,0,0,27,7
+2024-01-22,Monday,,A day before masterclass,Copy + Video,LinkedIn,2802,27,6,2,26,19
+2024-01-22,Monday,,A day before masterclass,Video + Story,Instagram,141,6,0,0,26,19
+2024-01-23,Tuesday,News,Generic Search terms update,Copy + Image,LinkedIn,11401,128,28,16,28,44
+2024-01-23,Tuesday,,These changes were personal,Copy + Video,LinkedIn,1689,20,2,0,28,44
+2024-01-23,Tuesday,News,Generic Search terms update,Copy + Image,Instagram,78,3,0,0,28,44
+2024-01-24,Wednesday,,The first session of the masterclass was a complete success!,Copy,LinkedIn,968,9,0,0,34,121
+2024-01-25,Thursday,,C6 Webinar,Copy + Webinar image,LinkedIn,844,7,0,1,18,21
+2024-01-25,Thursday,,"If day one was amazing, you have to see what's coming for day two!",Copy,LinkedIn,783,0,3,0,18,21
+2024-01-26,Friday,News,Images from multiple Sellers,Copy,LinkedIn,17924,157,53,24,36,73
+2024-01-26,Friday,,OSS Aniversary,Reel,Instagram,712,67,13,1,36,73
+2024-01-26,Friday,,Before you log off for the week,Copy + Image,LinkedIn,4470,34,16,2,36,73
+2024-01-26,Friday,,OSS Aniversary,Copy,LinkedIn,1065,6,0,1,36,73
+2024-01-29,Monday,Other,Beta Manage Inventory View,Copy,LinkedIn,3089,39,2,4,44,73
+2024-01-30,Tuesday,News,Product Lifecycle Support,Copy + Image,LinkedIn,1323,15,2,2,30,52
+2024-01-31,Wednesday,Update,Automated inventory removal,Copy,LinkedIn,2160,17,1,2,32,29
+2024-01-31,Wednesday,,Reel promo,Reel,Instagram,435,13,0,1,32,29
+2024-01-31,Wednesday,Announcement,C6 Webinar Last Day,Copy + Webinar image,LinkedIn,786,10,3,0,32,29
+2024-02-01,Thursday,,Poll challenge of being a leader,Copy,LinkedIn,2898,15,6,0,27,23
+2024-02-02,Friday,News,AI Personal Shopper,Copy,LinkedIn,2827,30,17,2,23,26
+2024-02-05,Monday,,The Old vs The New,Carrousel,LinkedIn,5841,91,45,2,24,49
+2024-02-05,Monday,,The Old vs The New,Carrousel,Instagram,541,16,1,2,24,49
+2024-02-06,Tuesday,Opinion Post,Amazon as the troubleshooting solution,Copy,LinkedIn,2583,18,2,1,27,91
+2024-02-07,Wednesday,,How did it all start? (3:48 - 4:49),Copy + Video,Instagram,755,48,5,1,51,43
+2024-02-07,Wednesday,,How did it all start? (3:48 - 4:49),Copy + Video,LinkedIn,2250,27,2,,51,43
+2024-02-08,Thursday,,Amazon's Sustainable Packaging Initiative came to save you some money 📦🌿,Copy,LinkedIn,2326,20,12,1,26,39
+2024-02-09,Friday,,[IG+LD] January RECAP,Copy + Video,LinkedIn,2701,43,11,1,14,52
+2024-02-09,Friday,,[IG+LD] January RECAP,Copy + Image,Instagram,381,9,0,,14,52
+2024-02-12,Monday,,Instant replacements for returns,Copy,LinkedIn,8818,52,14,5,23,45
+2024-02-13,Tuesday,,Rufus' role,Copy + Image,Instagram,272,7,0,,19,51
+2024-02-13,Tuesday,,Rufus' role,Copy + Image,LinkedIn,2133,25,12,0,19,51
+2024-02-14,Wednesday,,Where can I see what I'm being charged for each product?,Reel,Instagram,1391,56,3,4,24,21
+2024-02-14,Wednesday,,Where can I see what I'm being charged for each product?,Copy + Video,LinkedIn,2907,19,4,1,24,21
+2024-02-15,Thursday,,AI Pattern + Impact on sellers,Copy + Image,LinkedIn,4565,41,5,1,25,41
+2024-02-16,Friday,,Iceberg been an entrepreneur,Copy + Image,LinkedIn,1959,17,4,0,16,38
+2024-02-16,Friday,,Iceberg been an entrepreneur,Copy + Image,Instagram,259,11,1,,16,38
+2024-02-19,Monday,Update,Creator Connections Page,Copy,LinkedIn,1571,11,,,15,14
+2024-02-20,Tuesday,,News Amazons Compliance Situation,Copy,LinkedIn,3426,33,7,1,15,36
+2024-02-21,Wednesday,Opinion Post,Inside the Inventory Placement Fees,Copy + Image,LinkedIn,2831,11,3,,23,38
+2024-02-22,Thursday,News,Brand Benefits Metrics,Copy,LinkedIn,2049,2,1,,15,21
+2024-02-23,Friday,,Networking Party,Copy + Image,LinkedIn,784,23,7,,18,45
+2024-02-26,Monday,,MDS Event,Copy + Vane´s photo,LinkedIn,899,7,2,,21,15
+2024-07-01,Monday,Other,How does it works?,Copy + Image,LinkedIn,1317,12,2,,45,59
+2024-07-02,Tuesday,,What I found with Rufus,Copy + Video,LinkedIn,7848,58,19,4,32,76
+2024-07-03,Wednesday,News,Metis the Amazon Chatbot,Copy + Image,LinkedIn,3629,53,19,20,23,53
+2024-07-04,Thursday,,LD + IG Recap June,Copy + Video,LinkedIn,1518,20,5,,44,76
+2024-07-05,Friday,News,Nike coming back to Amazon,Copy + Image,LinkedIn,9677,109,18,5,19,62
+2024-07-05,Friday,News,Nike coming back to Amazon,Copy + Image,Instagram,230,9,2,2,19,62
+2024-07-08,Monday,News,Brand Tailored Promotion Update,Copy,LinkedIn,3583,60,17,5,18,70
+2024-07-09,Tuesday,News,Google changing the way search workk,Copy + Image,LinkedIn,1130,14,2,1,27,56
+2024-07-09,Tuesday,News,Google changing the way search workk,Copy + Image,Instagram,70,4,2,2,27,56
+2024-07-10,Wednesday,Other,Amazon VAT Changes,Copy,LinkedIn,5368,58,24,3,28,62
+2024-07-11,Thursday,,AI image generator for Ads,Copy + Image,LinkedIn,1323,25,4,,44,105
+2024-07-11,Thursday,,AI image generator for Ads,Copy + Image,Instagram,93,4,0,0,44,105
+2024-07-12,Friday,,Massive fraud around brand-registered listings,Copy + Image,LinkedIn,1593,32,10,2,25,58
+2024-07-15,Monday,Other,Landing page DAY 1,Copy + Video,LinkedIn,1713,40,4,,24,60
+2024-07-15,Monday,Other,Landing page DAY 1,Copy + Video,Instagram,196,7,0,0,24,60
+2024-07-16,Tuesday,,Prime Day x Rufus,Copy + Video,LinkedIn,2733,52,9,4,26,91
+2024-07-17,Wednesday,,Does Rufus learn from us?,Copy + Image,LinkedIn,1213,22,4,3,24,56
+2024-07-17,Wednesday,,Prime Day Poll,Poll,LinkedIn,5712,12,5,,24,56
+2024-07-17,Wednesday,,Does Rufus learn from us?,Copy + Image,Instagram,162,7,0,1,24,56
+2024-07-18,Thursday,,Landing page All about Rufus + Video launch,Copy + Video,LinkedIn,2392,32,10,,20,62
+2024-07-19,Friday,,Prime Day Results + Lead to Masterclass,Copy + Image,LinkedIn,1076,18,,,21,26
+2024-07-19,Friday,,Prime Day Results + Lead to Masterclass,Copy + Image,Instagram,258,7,1,2,21,26
+2024-07-22,Monday,,How keywords change overtime,Copy + Video,LinkedIn,1024,16,4,1,17,9
+2024-07-23,Tuesday,,Event Seller Fest,Copy + Image,LinkedIn,1843,40,8,1,10,52
+2024-07-23,Tuesday,,Event Seller Fest,Copy + Image,Instagram,267,11,1,2,10,52
+2024-07-24,Wednesday,,Adobe Analytics x Prime Day,Copy + Carrousel,LinkedIn,4405,57,18,3,12,31
+2024-07-25,Thursday,News,Update on Reimbursement Automation,Copy + Carrousel,LinkedIn,7036,80,21,11,15,66
+2024-07-25,Thursday,News,Update on Reimbursement Automation,Copy + Carrousel,Instagram,180,5,0,0,15,66
+2024-07-26,Friday,News,on-time delivery policy and shipping settings,Copy + Image,LinkedIn,2795,31,8,4,28,63
+2024-07-29,Monday,News,3D models on Amazon App,Copy + Video,LinkedIn,2169,36,5,1,23,58
+2024-07-29,Monday,News,3D models on Amazon App,Copy + Video,Instagram,145,8,0,0,23,58
+2024-07-30,Tuesday,News,FBA capacity limits for Black Friday,Copy + Image,LinkedIn,2422,38,8,1,25,32
+2024-07-31,Wednesday,,Spark & Inspire the new tiktok,Copy + Video,LinkedIn,1851,40,16,4,16,50
+2024-07-31,Wednesday,Other,FBA refund update,Copy + Video,LinkedIn,1244,13,3,2,16,50
+2024-07-31,Wednesday,,Spark & Inspire the new tiktok,Copy + Video,Instagram,354,7,0,0,16,50
+2024-08-01,Thursday,News,Bullet point requirements,Copy + Carrousel,LinkedIn,10939,132,47,27,25,98
+2024-08-01,Thursday,,Amazon Seller News Live,Video,LinkedIn,1041,19,1,1,25,98
+2024-08-02,Friday,Update,Images from multiple Sellers,Copy + Image,LinkedIn,2954,33,10,5,32,122
+2024-08-06,Tuesday,News,Digital services fee,Copy + Carrousel,LinkedIn,1736,17,1,2,30,68
+2024-08-07,Wednesday,,Recap July,Copy + Video,LinkedIn,1490,39,9,3,36,159
+2024-08-07,Wednesday,Reminder,Seller Fest,Copy,LinkedIn,905,22,1,,36,159
+2024-08-08,Thursday,News,Beta Seller Support Page,Copy + Video,LinkedIn,13120,226,58,27,55,256
+2024-08-08,Thursday,News,Beta Seller Support Page,Copy + Video,Instagram,274,15,0,2,55,256
+2024-11-04,Monday,Update,Coupons,Copy + Image,LinkedIn,2398,40,16,2,20,43
+2024-11-04,Monday,Event,AI Hacks,Repost from another account,LinkedIn,,,,,20,43
+2024-11-05,Tuesday,News,Amazon Q3 Earnings Results,Copy + Image,LinkedIn,2189,10,4,0,16,32
+2024-11-05,Tuesday,,Seller Workshop & Holiday Party,Repost from another account,LinkedIn,,,,,16,32
+2024-11-06,Wednesday,News,Amazon Ads & Audiences,Copy + Image,LinkedIn,1804,13,9,0,22,22
+2024-11-06,Wednesday,News,Robots at Fulfillment centers,Copy + Video,LinkedIn,,9,10,1,22,22
+2024-11-07,Thursday,Poll,Golden Seller Awards,Repost from another account,LinkedIn,2004,,,,14,36
+2024-11-08,Friday,,Amazon Seller School,Video,LinkedIn,3215,9,3,0,22,32
+2024-11-08,Friday,,AI Optimization,Poll,LinkedIn,,6,1,1,22,32
+2024-11-10,Sunday,,AI Algorithms,Copy + Video,LinkedIn,1853,27,4,1,9,30
+2024-11-11,Monday,Event,I won the AI Hack,Copy + Image,LinkedIn,3215,78,14,0,29,64
+2024-11-12,Tuesday,Event,Worlddef Dubai 2024,Copy + Image,LinkedIn,2036,31,10,0,20,37
+2024-11-13,Wednesday,,The way to focus,Poll,LinkedIn,2049,13,9,0,35,25
+2024-11-14,Thursday,,Amazon Haul,Copy + Image,LinkedIn,4246,40,29,4,34,68
+2024-11-15,Friday,,Rufus AI Listing Optimization,Carrousel,LinkedIn,2488,29,6,2,35,41
+2024-11-17,Sunday,News,Business Report Dropdown menu,Copy + Image,LinkedIn,,33,5,2,24,23
+2024-11-18,Monday,Other,The Art of Keeping Sellers in the Dark,Copy + Image,LinkedIn,,31,6,1,35,46
+2024-11-19,Tuesday,News,2025 Amazon Fees,Copy + Image,LinkedIn,,171,22,20,32,91
+2024-11-19,Tuesday,,Sellers in Your Community program,Copy + Image,LinkedIn,6290,79,9,1,32,91
+2024-11-20,Wednesday,News,2025 Amazon Fees Analysis,Copy + Image,LinkedIn,8926,37,10,3,63,147
+2024-11-21,Thursday,Update,Amazon questions on mobile,Copy + Video,LinkedIn,4387,55,21,4,28,91
+2024-11-22,Friday,Reminder,Worldef Dubai 2024,Copy + Image,LinkedIn,2062,31,4,0,29,39
+2024-11-23,Saturday,Personal Post,Robots and the future,Copy + Image,LinkedIn,1510,30,4,0,16,42
+2024-11-24,Sunday,,Skiing season,Copy + Image,LinkedIn,1792,60,11,0,19,46
+2024-11-24,Sunday,,Skiing season,Copy + Image,Instagram,196,6,0,1,19,46
+2024-11-25,Monday,Update,Save Product Detail Attributes,Copy + Carrousel,LinkedIn,4554,141,33,13,29,96
+2024-11-25,Monday,Update,Save Product Detail Attributes,Copy + Carrousel,Instagram,276,12,1,1,29,96
+2024-11-26,Tuesday,,C6 + Accelerate Interviews,Copy,LinkedIn,5385,39,7,1,34,98
+2024-11-27,Wednesday,SOP,Videos for Variations,Copy + Video,LinkedIn,4913,121,17,11,43,91
+2024-11-28,Thursday,Event,London & C6,Copy + Image,LinkedIn,3936,38,3,2,22,87
+2024-11-28,Thursday,Event,London & C6,Copy + Image,Instagram,171,6,0,0,22,87
+2024-11-29,Friday,Personal Post,Thanksgiving & Friendsgiving,Copy + Image,LinkedIn,2764,66,11,2,28,64
+2024-11-30,Saturday,SOP,Image Manager’s country-specific features,Copy + Video,LinkedIn,3351,72,13,5,20,78
+2024-11-30,Saturday,SOP,Image Manager’s country-specific features,Copy + Video,Instagram,161,9,0,0,20,78
+2024-12-01,Sunday,Short,C6 Interview - Generative AI,Copy + Link,LinkedIn,2844,21,10,0,21,65
+2024-12-02,Monday,Reminder,World Ef,Copy + Image,LinkedIn,2630,24,4,0,31,63
+2024-12-03,Tuesday,Repost,Adobe & Tiktok Blackfriday,Repost from another account,LinkedIn,3076,,,,21,63
+2024-12-04,Wednesday,Whitepaper,AI & C6,Copy + Image,LinkedIn,2888,18,5,0,25,50
+2024-12-05,Thursday,Other,I won Best Social Media Rising Star,Copy + Image,LinkedIn,4459,148,59,1,55,120
+2024-12-05,Thursday,Other,I won Best Social Media Rising Star,Copy + Image,Instagram,258,6,0,0,55,120
+2024-12-06,Friday,News,Product Bundling policy,Copy + Image,LinkedIn,4748,68,16,4,41,134
+2024-12-07,Saturday,,,,LinkedIn,2560,,,,26,63
+2024-12-08,Sunday,,,,LinkedIn,1667,,,,13,23
+2024-12-09,Monday,,C6 Survey for Coaching session,Copy + Image,LinkedIn,2693,31,6,0,30,56
+2024-12-09,Monday,,C6 Survey for Coaching session,Copy + Image,Instagram,254,9,0,1,30,56
+2024-12-10,Tuesday,Personal Post,Christmas tree,Copy + Image,LinkedIn,2535,26,6,0,27,49
+2024-12-11,Wednesday,News,2025 fees and more,Copy + Carrousel,LinkedIn,2319,22,6,4,21,40
+2024-12-12,Thursday,News,High demand and limited appointments,Copy + Image,LinkedIn,5958,85,33,12,32,89
+2024-12-12,Thursday,News,High demand and limited appointments,Copy + Image,Instagram,243,8,1,0,32,89
+2024-12-13,Friday,News,Amazon new selling experience,Copy + Image,LinkedIn,5605,87,17,6,32,93
+2024-12-13,Friday,News,Amazon new selling experience,Copy + Image,Instagram,146,7,0,0,32,93
+2024-12-14,Saturday,,Recap November,Copy + Video,LinkedIn,3153,8,0,0,19,45
+2024-12-15,Sunday,News,Amazon Ireland,Copy + Image,LinkedIn,4543,151,27,11,17,88
+2024-12-16,Monday,,News Part 2 2025 Fees and more,Copy + Image,LinkedIn,5763,30,7,5,24,104
+2024-12-17,Tuesday,Repost,Example of hyperpersonalization,Repost from another account,LinkedIn,4831,,,,32,62
+2024-12-18,Wednesday,News,Amazon EU Fee Updates,Copy + Image,LinkedIn,4668,63,20,3,37,75
+2024-12-18,Wednesday,News,Amazon EU Fee Updates,Copy + Image,Instagram,236,5,2,2,37,75
+2024-12-19,Thursday,News,Amazon DSP Contextual Targeting,Carrousel,LinkedIn,3246,31,17,3,46,75
+2024-12-20,Friday,Other,Rufus Study,Copy + Image,LinkedIn,2237,31,4,2,32,41
+2024-12-21,Saturday,Announcement,Sellerverse CC360,Copy + Video,LinkedIn,1817,22,3,0,18,33
+2024-12-21,Saturday,Announcement,Sellerverse CC360,Copy + Video,Instagram,162,4,2,0,18,33
+2024-12-22,Sunday,Short,Tor Steiner,Copy + Video,LinkedIn,1650,26,7,1,22,17
+2024-12-23,Monday,Fun,Check 2024,Copy + GIF,LinkedIn,2312,15,5,1,32,50
+2024-12-24,Tuesday,News,Prime Exclusive Discounts tool removed,Copy + Carrousel,LinkedIn,3175,160,23,21,38,51
+2024-12-25,Wednesday,,,,LinkedIn,3499,,,,14,72
+2024-12-26,Thursday,Other,The New Era of Amazon Listings,Poll,LinkedIn,2990,29,10,0,22,44
+2024-12-27,Friday,,,,LinkedIn,2780,,,,20,43
+2024-12-28,Saturday,,,,LinkedIn,1828,,,,20,26
+2024-12-29,Sunday,Short,Tor Steiner Generative AI,Copy + Video,LinkedIn,2087,23,7,0,17,10
+2024-12-30,Monday,,Amazon Wrapped,Copy + Video,LinkedIn,2346,33,15,1,26,39
+2024-12-30,Monday,,Amazon Wrapped,Copy + Video,Instagram,250,14,2,1,26,39
+2024-12-31,Tuesday,Repost,Importance of visual content to Rufus,Repost from another account,LinkedIn,2457,,,,17,37
+2025-01-01,Wednesday,,,,LinkedIn,1248,,,,22,27
+2025-01-02,Thursday,Event,EUSECON25,Copy + Image,LinkedIn,2134,31,5,2,17,40
+2025-01-02,Thursday,,SPS Commerce by C6,Repost from another account,LinkedIn,,,,,17,40
+2025-01-02,Thursday,Repost,Carbon6 x Public traded company,Repost from another account,LinkedIn,,,,,17,40
+2025-01-02,Thursday,Event,EUSECON25,Copy + Image,Instagram,271,14,0,2,17,40
+2025-01-03,Friday,News,New product title requirements,Copy + Carrousel,LinkedIn,3934,49,20,5,26,77
+2025-01-03,Friday,News,New product title requirements,Copy + Carrousel,Instagram,200,7,2,1,26,77
+2025-01-04,Saturday,News,Images Compliance Status,Copy + Image,LinkedIn,4625,127,13,10,29,91
+2025-01-04,Saturday,News,Images Compliance Status,Copy + Image,Instagram,87,5,0,2,29,91
+2025-01-05,Sunday,Short,Tor Steiner AMZ Accelerate,Copy + Video,LinkedIn,3606,21,4,1,18,58
+2025-01-06,Monday,News,Path of conversion Ads,Copy + Image,LinkedIn,5437,115,30,3,30,103
+2025-01-07,Tuesday,Recap,new style,Copy,LinkedIn,5699,41,6,0,42,80
+2025-01-08,Wednesday,Poll,2025 Wishlist,Poll,LinkedIn,3816,11,6,0,34,44
+2025-01-09,Thursday,News,SQL Generator to Amazon Marketing Cloud,Copy + Carrousel,LinkedIn,4869,81,17,8,28,89
+2025-01-09,Thursday,News,SQL Generator to Amazon Marketing Cloud,Copy + Carrousel,Instagram,155,5,0,2,28,89
+2025-01-10,Friday,News,Walmart's release their GenAI search tool,Copy + Video,LinkedIn,5620,54,17,2,31,85
+2025-01-10,Friday,,How many AI years are packed into just 1 human year?,Poll,LinkedIn,3267,3,1,0,31,85
+2025-01-11,Saturday,SOP,Image Generator Beta + AI,Copy + Video,LinkedIn,3138,34,11,2,16,37
+2025-01-11,Saturday,SOP,Image Generator Beta + AI,Copy + Video,Instagram,430,19,0,2,16,37
+2025-01-12,Sunday,Short,Tor Steiner Last video,Copy + Video,LinkedIn,3124,10,2,0,20,41
+2025-01-13,Monday,Opinion Post,Jeff Bezos on Deliveries,Copy + Image,LinkedIn,2558,109,12,2,29,16
+2025-01-13,Monday,Opinion Post,Jeff Bezos on Deliveries,Copy + Image,Instagram,438,22,0,2,29,16
+2025-01-14,Tuesday,,,,LinkedIn,2843,,,,37,33
+2025-01-15,Wednesday,Opinion Post,Difference between Amazon and China Ecommerce,Copy + Image,LinkedIn,3678,19,11,1,32,41
+2025-01-15,Wednesday,Opinion Post,Difference between Amazon and China Ecommerce,Copy + Image,Instagram,364,7,2,1,32,41
+2025-01-16,Thursday,News,Updates to packaging requirements,Copy + Carrousel,LinkedIn,2544,14,5,1,24,29
+2025-01-16,Thursday,News,Updates to packaging requirements,Copy + Carrousel,Instagram,513,24,2,2,24,29
+2025-01-17,Friday,News,360-degree image to be discontinued,Copy,LinkedIn,3451,25,7,1,32,51
+2025-01-18,Saturday,Service,Secondary Language Optimization,Copy + Image,LinkedIn,3063,9,2,0,17,23
+2025-01-18,Saturday,Service,Secondary Language Optimization,Copy + Image,Instagram,334,16,1,1,17,23
+2025-01-19,Sunday,Short,C6 Interview - Embedded Apps,Copy + Video,LinkedIn,10978,19,9,0,21,63
+2025-01-20,Monday,Opinion Post,AI Choices on the products and trends,Copy + Image,LinkedIn,11668,23,6,0,18,73
+2025-01-21,Tuesday,Repost,New product title requirements,Repost from another account,LinkedIn,3131,,,,22,32
+2025-01-22,Wednesday,Poll,Rufus Click learning,Poll,LinkedIn,2158,5,5,0,25,19
+2025-01-23,Thursday,Event,Free AI Webinar with Carbon6,Copy + Image,LinkedIn,1616,9,2,0,30,25
+2025-01-23,Thursday,Event,Free AI Webinar with Carbon6,Copy + Image,Instagram,213,12,0,1,30,25
+2025-01-24,Friday,SOP,Inventory Defect and Reimbursement,Copy + Video,LinkedIn,4033,128,16,23,25,61
+2025-01-25,Saturday,,,,LinkedIn,3028,,,,29,55
+2025-01-26,Sunday,Short,C6 Interview - Embedded Apps,Copy + Video,LinkedIn,2342,17,11,0,14,37
+2025-01-27,Monday,Event,Amazon FBA & eCommerce Success in 2025,Copy + Link,LinkedIn,2315,11,2,0,38,35
+2025-01-28,Tuesday,Other,Beta AI Spreadsheet convetion,Copy + Carrousel,LinkedIn,3766,76,20,8,19,61
+2025-01-28,Tuesday,Other,Beta AI Spreadsheet convetion,Copy + Carrousel,Instagram,155,8,2,0,19,61
+2025-01-29,Wednesday,Other,Rufus & New Models,Copy + Image,LinkedIn,4966,76,24,3,26,99
+2025-01-29,Wednesday,Other,Rufus & New Models,Copy + Image,Instagram,531,11,1,2,26,99
+2025-01-30,Thursday,,,,LinkedIn,2866,,,,23,28
+2025-01-31,Friday,Opinion Post,USA tariffs effect,Copy + Image,LinkedIn,2637,16,6,0,14,38
+2025-01-31,Friday,Opinion Post,USA tariffs effect,Copy + Image,Instagram,247,14,1,0,14,38
+2025-02-01,Saturday,News,Amazon Drone for deliveries in UK,Copy + Image,LinkedIn,2339,15,3,0,30,15
+2025-02-02,Sunday,Short,C6 Interview - Embedded Apps,Copy + Video,LinkedIn,2613,14,6,0,34,16
+2025-02-02,Sunday,Short,C6 Interview - Embedded Apps,Copy + Video,Instagram,232,11,0,2,34,16
+2025-02-03,Monday,Reminder,2025 FBA inbound placement service fee,Copy + Image,LinkedIn,5709,99,25,9,36,66
+2025-02-03,Monday,Reminder,2025 FBA inbound placement service fee,Copy + Image,Instagram,206,10,0,0,36,66
+2025-02-04,Tuesday,Event,Market Master Think Tank,Copy + Image,LinkedIn,6632,19,5,1,29,78
+2025-02-05,Wednesday,News,EU targets Amazon,Copy + Image,LinkedIn,2310,22,11,0,21,30
+2025-02-05,Wednesday,News,EU targets Amazon,Copy + Image,Instagram,163,8,0,2,21,30
+2025-02-06,Thursday,Poll,Amazon and International situation,,LinkedIn,1829,,,,16,20
+2025-02-07,Friday,Case Study,Reserve - Quarantine,Copy + Carrousel,LinkedIn,1945,25,5,2,29,25
+2025-02-08,Saturday,SOP,AI Powered Posts for Valentines Day,Copy + Video,LinkedIn,1074,37,5,3,11,16
+2025-02-09,Sunday,Short,User permissions,Copy + Video,LinkedIn,1740,32,21,2,10,31
+2025-02-10,Monday,News,Amazon Q4 Earnings,Copy + Image,LinkedIn,,11,5,1,21,83
+2025-02-10,Monday,Repost,AI C6 Webinar,Repost from another account,LinkedIn,3958,,,,21,83
+2025-02-11,Tuesday,Case Study,Valentines Day,Copy + Image,LinkedIn,2240,9,3,0,28,45
+2025-02-11,Tuesday,Case Study,Valentines Day,Copy + Image,Instagram,379,12,1,1,28,45
+2025-02-12,Wednesday,News,Automatic minimum thresholds for order,Copy + Image,LinkedIn,4008,53,18,8,25,62
+2025-02-13,Thursday,Opinion Post,Enshittification on Amazon,Copy + Image,LinkedIn,4395,33,7,0,21,47
+2025-02-13,Thursday,,The Taylor Swift phenomenon,Repost from another account,LinkedIn,,,,,21,47
+2025-02-14,Friday,News,Beta Shop from brand sites on Amazon,Copy + GIF,LinkedIn,2619,19,6,1,16,29
+2025-02-14,Friday,News,Beta Shop from brand sites on Amazon,Copy + GIF,Instagram,378,20,1,0,16,29
+2025-02-15,Saturday,Event,Big Spring Sale,Copy + Image,LinkedIn,1308,19,6,2,18,19
+2025-02-16,Sunday,Short,Opening a case and providing proof,Copy + Video,LinkedIn,2705,27,10,1,10,41
+2025-02-16,Sunday,Short,Opening a case and providing proof,Copy + Video,Instagram,154,7,1,2,10,41
+2025-02-17,Monday,Opinion Post,US Sellers strategy vs China Sellers,Copy + Image,LinkedIn,1621,16,6,2,30,41
+2025-02-18,Tuesday,News,Bye Bye Inspire Welcome AI,Copy + Image,LinkedIn,4568,45,25,3,21,33
+2025-02-18,Tuesday,News,Bye Bye Inspire Welcome AI,Copy + Image,Instagram,176,8,2,0,21,33
+2025-02-19,Wednesday,Trend,AI Agents and the future of Amazon,Copy + Image,LinkedIn,1144,19,11,1,25,72
+2025-02-20,Thursday,Case Study,Norm,Copy + Image,LinkedIn,1973,46,19,2,17,60
+2025-02-21,Friday,Event,Seller Week,Copy + Video,LinkedIn,634,11,1,0,22,40
+2025-02-21,Friday,Event,Seller Week,Copy + Video,Instagram,300,7,2,2,22,40
+2025-02-22,Saturday,Opinion Post,Volume over Quality?,Copy + Image,LinkedIn,1424,37,10,2,15,30
+2025-02-23,Sunday,Short,Rufus Principles,Copy + Video,LinkedIn,786,20,12,2,15,28
+2025-02-24,Monday,News,Customers usually keep this item,Copy + Image,LinkedIn,11052,80,21,3,23,68
+2025-02-24,Monday,,Amazon Shoppers using Rufus,Repost from another account,LinkedIn,1042,,,,23,68
+2025-02-25,Tuesday,Reminder,Seller Week,Copy + Video,LinkedIn,13467,14,4,0,31,48
+2025-02-25,Tuesday,Reminder,Seller Week,Copy + Video,Instagram,177,5,0,2,31,48
+2025-02-26,Wednesday,Case Study,Vanishing Variations Case,Copy + Image,LinkedIn,15320,210,48,19,31,121
+2025-02-26,Wednesday,,Two AI agents,Repost from another account,LinkedIn,,,,,31,121
+2025-02-27,Thursday,Short,Amazon is built for Brands,Copy + Video,LinkedIn,6360,48,16,1,57,110
+2025-02-28,Friday,News,Alexa AI-powered + Rufus,Copy + Video,LinkedIn,3147,26,8,4,44,75
+2025-02-28,Friday,News,Manage Your Sourcing Costs page,Copy + Image,LinkedIn,4279,37,12,6,44,75
+2025-02-28,Friday,News,Alexa AI-powered + Rufus,Copy + Video,Instagram,78,4,0,0,44,75
+2025-02-28,Friday,News,Manage Your Sourcing Costs page,Copy + Image,Instagram,471,13,0,0,44,75
+2025-03-01,Saturday,News,Amazon Solution Providers Portal,Copy + Image,LinkedIn,164043,770,89,116,88,287
+2025-03-02,Sunday,Short,How to win Brands,Copy + Video,LinkedIn,3631,41,12,0,226,401
+2025-03-03,Monday,Case Study,Brand Registry,Copy + Image,LinkedIn,6367,38,17,6,72,127
+2025-03-03,Monday,Case Study,Brand Registry,Copy + Image,Instagram,211,7,0,0,72,127
+2025-03-04,Tuesday,Other,"For agency, freelancer, or consultant",Copy + Video,LinkedIn,26350,313,59,49,79,162
+2025-03-05,Wednesday,News,AHA Emergency Contact verification launch,Copy + Image,LinkedIn,5204,61,17,6,99,283
+2025-03-06,Thursday,Recap,February,Copy + Image,LinkedIn,2419,38,13,7,60,137
+2025-03-06,Thursday,Recap,February,Copy + Image,Instagram,265,12,0,0,60,137
+2025-03-07,Friday,Reminder,Seller Week,Copy + Video,LinkedIn,3385,24,11,0,61,73
+2025-03-08,Saturday,Event,"""Women's Day"" Women in the industry",Copy + Carrousel,LinkedIn,4583,61,16,2,35,67
+2025-03-09,Sunday,Short,Data is Queen,Copy + Video,LinkedIn,1801,24,14,1,40,77
+2025-03-10,Monday,Case Study,AH Violation Warnings,Copy + Image,LinkedIn,3748,47,17,3,59,79
+2025-03-11,Tuesday,Update,Changes to Case Openings,Copy + Video,LinkedIn,1753,21,9,1,53,83
+2025-03-12,Wednesday,Reminder,Prosper 2025,Copy + Image,LinkedIn,1640,44,5,1,40,58
+2025-03-12,Wednesday,Reminder,Prosper 2025,Copy + Image,Instagram,442,24,0,2,40,58
+2025-03-13,Thursday,Opinion Post,Recap News,Copy + Link,LinkedIn,3318,26,9,2,35,46
+2025-03-14,Friday,News,Error code on titles & Policy,Copy + GIF,LinkedIn,17429,170,27,33,36,98
+2025-03-14,Friday,News,Error code on titles & Policy,Copy + GIF,Instagram,608,22,0,0,36,98
+2025-03-15,Saturday,Repost,AWD Fees Update,Repost,LinkedIn,437,4,2,0,39,78
+2025-03-16,Sunday,Short,C6 Interview - Embedded Apps,Copy + Video,LinkedIn,2226,12,8,0,28,48
+2025-03-17,Monday,Other,Setting up your account,Copy + Video,LinkedIn,28244,255,70,41,35,124
+2025-03-17,Monday,Other,Setting up your account,Copy + Video,Instagram,210,5,0,2,35,124
+2025-03-18,Tuesday,Opinion Post,Amazon Placement Fees & Docks,Copy + Link,LinkedIn,2659,14,6,1,55,164
+2025-03-19,Wednesday,Opinion Post,Amazon vs Walmart AI + Expansion,Copy + Video,LinkedIn,2117,28,9,1,31,79
+2025-03-20,Thursday,News,Remove meltable FBA inventory,Copy + Image,LinkedIn,6817,61,18,7,28,67
+2025-03-21,Friday,News,Promotions Fee Announcement,Copy + Image,LinkedIn,8990,97,14,12,26,124
+2025-03-22,Saturday,News,AI-Powered Translation Framework,Copy + Image,LinkedIn,1555,25,10,1,31,63
+2025-03-22,Saturday,,The algorithm chose you,Repost from another account,LinkedIn,1445,,,,31,63
+2025-03-22,Saturday,News,AI-Powered Translation Framework,Copy + Image,Instagram,141,3,0,1,31,63
+2025-03-23,Sunday,Short,Overcoming mental barriers,Copy + Video,LinkedIn,1556,28,8,0,24,45
+2025-03-24,Monday,News,Project Amelia - Beta Seller Assistant,Copy + Video,LinkedIn,1628,19,9,0,30,61
+2025-03-24,Monday,News,Project Amelia - Beta Seller Assistant,Copy + Video,Instagram,165,8,2,0,30,61
+2025-03-25,Tuesday,News,Brand Builder,Copy + Image,LinkedIn,3256,44,20,4,31,63
+2025-03-25,Tuesday,News,Brand Builder,Copy + Image,Instagram,359,14,0,0,31,63
+2025-03-26,Wednesday,Service,Ongoing Support,Copy,LinkedIn,2065,16,10,0,18,46
+2025-03-27,Thursday,Other,Carbon 6 Promotion fee Calculador,Copy + Video,LinkedIn,6638,90,25,9,33,62
+2025-03-28,Friday,Case Study,Sales Drop due to States Restrictions,Copy + Image,LinkedIn,1771,30,8,1,21,81
+2025-03-28,Friday,Case Study,Sales Drop due to States Restrictions,Copy + Image,Instagram,123,6,1,1,21,81
+2025-03-29,Saturday,News,Amazon’s AI-powered ‘Interests’ feature,Copy + Video,LinkedIn,1162,15,0,2,22,35
+2025-03-30,Sunday,Short,Connect the dots with AI,Copy + Video,LinkedIn,1114,15,3,0,15,23
+2025-03-31,Monday,Service,Ongoing Support,Copy + Carrousel,LinkedIn,2790,30,9,3,17,33
+2025-04-01,Tuesday,Event,C6 Hustlying Margins,Copy + Image,LinkedIn,1139,15,3,0,33,36
+2025-04-01,Tuesday,Event,C6 Hustlying Margins,Copy + Image,Instagram,133,6,1,0,33,36
+2025-04-02,Wednesday,News,AWD Inventory for Prime Day,Copy + Image,LinkedIn,1508,28,7,0,39,48
+2025-04-02,Wednesday,News,AWD Inventory for Prime Day,Copy + Image,Instagram,150,7,0,0,39,48
+2025-04-03,Thursday,Opinion Post,AI Playbook,Copy + Image,LinkedIn,3383,41,12,2,27,50
+2025-04-04,Friday,Recap,March,Copy + Image,LinkedIn,1762,28,4,2,48,43
+2025-04-04,Friday,Recap,March,Copy + Image,Instagram,258,10,2,2,48,43
+2025-04-05,Saturday,News,Introducing Amazon Nova Act,Copy + GIF,LinkedIn,3513,55,16,5,23,57
+2025-04-06,Sunday,Short,C6 Interview - Customer Journey Analytics,Copy + Video,LinkedIn,1281,15,5,0,25,43
+2025-04-06,Sunday,Short,C6 Interview - Customer Journey Analytics,Copy + Video,Instagram,187,9,2,0,25,43
+2025-04-07,Monday,News,Long context hallucination detection,Copy + Image,LinkedIn,1344,22,16,2,31,51
+2025-04-07,Monday,News,Long context hallucination detection,Copy + Image,Instagram,268,15,0,0,31,51
+2025-04-08,Tuesday,,Amazon Nova Sonic,Repost,LinkedIn,571,,,,39,27
+2025-04-09,Wednesday,Trend,Vanessa Toy,Copy + Image,LinkedIn,3362,56,7,0,31,44
+2025-04-10,Thursday,Personal Post,Anxiety and life right now,Copy + Image,LinkedIn,2985,79,28,1,22,75
+2025-04-10,Thursday,Personal Post,Anxiety and life right now,Copy + Image,Instagram,119,5,0,1,22,75
+2025-04-11,Friday,News,Amazon Annual letter to shareholders - 2024,Copy + Image,LinkedIn,2099,33,5,2,22,74
+2025-04-11,Friday,News,Amazon Annual letter to shareholders - 2024,Copy + Image,Instagram,279,15,0,0,22,74
+2025-04-12,Saturday,News & Insights,Amazon Next-Gen 2.0 Dashboard,Copy + Image,LinkedIn,3786,41,8,4,11,35
+2025-04-13,Sunday,,Email from BÉIS,Repost,LinkedIn,2208,,,,20,44
+2025-04-13,Sunday,Short,Rufus Mastermind,Copy + Video,LinkedIn,1103,19,3,0,20,44
+2025-04-14,Monday,News,Amazon position on the tariffs,Copy + Image,LinkedIn,18464,215,34,21,41,142
+2025-04-15,Tuesday,,,,LinkedIn,,,,,69,108
+2025-04-16,Wednesday,News & Insights,C6 Amazon Tariffs Update with Free Calculator,Copy + Image,LinkedIn,3494,35,7,4,36,68
+2025-04-17,Thursday,Other,CXO Dispatch,Copy + Video,LinkedIn,1433,14,7,0,27,58
+2025-04-18,Friday,Case Study,Listing with pesticide claims,Copy + Image,LinkedIn,2003,19,12,0,23,-3
+2025-04-19,Saturday,,,,LinkedIn,,,,,20,15
+2025-04-20,Sunday,Short,What used to work on Amazon,Copy + Video,LinkedIn,1386,18,6,0,12,26
+2025-04-20,Sunday,Short,What used to work on Amazon,Copy + Video,Instagram,371,15,0,0,12,26
+2025-04-21,Monday,News & Insights,Amazon AI innovations to stop fraud and counterfeits,Copy + Carrousel,LinkedIn,2164,36,13,0,23,46
+2025-04-22,Tuesday,News,Shopify x Chatgpt,Copy,LinkedIn,6255,75,12,4,29,54
+2025-04-22,Tuesday,,Waste of ad spend,Repost,LinkedIn,,,,,29,54
+2025-04-23,Wednesday,Event,LIVE TARIFF STRATEGY by Mina Elias,Copy + Link,LinkedIn,2558,15,9,1,30,42
+2025-04-24,Thursday,Poll,Life in Amazon right now,Poll,LinkedIn,4927,11,12,1,27,53
+2025-04-25,Friday,News,Amazon’s new restock policy,Copy + Image,LinkedIn,3858,49,11,6,34,51
+2025-04-26,Saturday,,,,LinkedIn,,,,,14,13
+2025-04-27,Sunday,Short,Understanding your Audience,Copy + Video,LinkedIn,1043,15,5,0,16,11
+2025-04-27,Sunday,Short,Understanding your Audience,Copy + Video,Instagram,379,20,0,1,16,11
+2025-04-28,Monday,Reminder,Prime Day shipments + AWD,Copy + Image,LinkedIn,5519,93,22,11,18,65
+2025-04-28,Monday,Reminder,Prime Day shipments + AWD,Copy + Image,Instagram,277,6,0,1,18,65
+2025-04-29,Tuesday,News & Insights,Capacity limit adjustment,Copy + Carrousel,LinkedIn,2789,36,19,3,37,76
+2025-04-30,Wednesday,News & Insights,Amazon Badges for returns,Copy + Image,LinkedIn,11566,179,26,27,29,79
+2025-04-30,Wednesday,News & Insights,Amazon Badges for returns,Copy + Image,Instagram,263,15,0,2,29,79
+2025-05-01,Thursday,Personal Post,Dinner at Prospers,Copy + Image,LinkedIn,2063,38,6,0,27,97
+2025-05-02,Friday,News & Insights,ChatGPT Improved Shopping Results,Copy + Image,LinkedIn,4823,66,10,11,30,74
+2025-05-03,Saturday,,,,LinkedIn,,,,,41,70
+2025-05-04,Sunday,Short,Hyper-personalization,Copy + Video,LinkedIn,1064,21,10,1,16,44
+2025-05-04,Sunday,Short,Hyper-personalization,Copy + Video,Instagram,327,8,0,0,16,44
+2025-05-05,Monday,Personal Post,"Hustling culture, the non stop culture",Copy + Image,LinkedIn,1383,18,12,0,30,57
+2025-05-06,Tuesday,Opinion Post,Expectatives over trendy products,Copy + Image,LinkedIn,1583,27,13,2,32,26
+2025-05-07,Wednesday,,,,LinkedIn,,,,,21,38
+2025-05-08,Thursday,,AspiCon 2025 is coming June 24th,Repost,LinkedIn,,,,,19,26
+2025-05-09,Friday,Case Study,Amazon calling ASINS as generic,Copy + Carrousel,LinkedIn,4299,46,15,5,27,40
+2025-05-10,Saturday,,,,LinkedIn,,,,,14,20
+2025-05-11,Sunday,Short,First step to solve issues,Copy + Video,LinkedIn,1505,19,10,0,7,16
+2025-05-12,Monday,Personal Post,Vanessa in Industry/C6/OSS,Copy + Image,LinkedIn,2636,76,11,1,11,50
+2025-05-12,Monday,Personal Post,Vanessa in Industry/C6/OSS,Copy + Image,Instagram,331,7,2,1,11,50
+2025-05-13,Tuesday,News & Insights,Changes to Seller Fulfilled Prime,Copy + Image,LinkedIn,3768,52,15,6,24,49
+2025-05-14,Wednesday,News & Insights,Amazon's Climate Pledge Friendly Program,Copy + Image,LinkedIn,1970,32,13,1,23,62
+2025-05-15,Thursday,News & Insights,Amazon storing data from external sources,Copy + Image,LinkedIn,44633,382,61,48,26,100
+2025-05-15,Thursday,News & Insights,Amazon storing data from external sources,Copy + Image,Instagram,321,15,1,2,26,100
+2025-05-16,Friday,Event,FUND TANK,Copy + Image,LinkedIn,13470,167,33,2,66,236
+2025-05-16,Friday,Event,FUND TANK,Copy + Image,Instagram,225,11,2,0,66,236
+2025-05-17,Saturday,,,,LinkedIn,,,,,46,157
+2025-05-18,Sunday,,,,LinkedIn,,,,,30,65
+2025-05-19,Monday,News & Insights,Minimum Inventory Level metric,Copy + Image,LinkedIn,2696,50,16,6,37,105
+2025-05-20,Tuesday,Case Study,Error 8541,Carrousel,LinkedIn,3661,50,19,2,39,110
+2025-05-21,Wednesday,News & Insights,Backend w Kevin King Podcast,Copy + Image,LinkedIn,2710,61,9,5,27,78
+2025-05-22,Thursday,Opinion Post,Agentic era on Amazon,Copy + Image,LinkedIn,3780,71,12,1,28,70
+2025-05-23,Friday,News & Insights,Change to Buyer-Seller Messaging options,Copy + Image,LinkedIn,1789,26,8,1,15,79
+2025-05-24,Saturday,SOP,Market Basket Analysis,Copy + Video,LinkedIn,4585,81,24,8,29,73
+2025-05-25,Sunday,Short,Old experience vs New Experience,Copy + Video,LinkedIn,1051,13,8,1,15,47
+2025-05-26,Monday,News & Insights,Product and food safety policy compliance to AH dashboard,Copy + Image,LinkedIn,2294,42,15,6,32,61
+2025-05-27,Tuesday,Other,AI Audio Summaries,Copy + Video,LinkedIn,2256,43,16,5,33,96
+2025-05-28,Wednesday,Other,Navigate Tariffs & Restock Limits - Community calls,Copy + Image,LinkedIn,1844,36,12,1,35,69
+2025-05-29,Thursday,News & Insights,June/July 2025 FBA Capacity Limits Adjustment,Copy + Image,LinkedIn,1681,33,13,1,48,79
+2025-05-30,Friday,News & Insights,Amazon Business Report,Copy + Video,LinkedIn,2537,40,8,7,25,82
+2025-05-31,Saturday,SOP,Demographics,Copy + Video,LinkedIn,3265,65,11,4,15,80
+2025-06-01,Sunday,Short,CPF certification as a shortcut,Copy + Video,LinkedIn,1155,20,11,0,22,56
+2025-06-01,Sunday,Short,CPF certification as a shortcut,Copy + Video,Instagram,133,6,0,0,22,56
+2025-06-02,Monday,Personal Post,From Account Manager to my Agency,Copy + Image,LinkedIn,2222,65,18,1,17,86
+2025-06-03,Tuesday,Opinion Post,Chatgpt creating possibilities,Copy + Image,LinkedIn,1972,34,12,0,30,78
+2025-06-03,Tuesday,Opinion Post,Chatgpt creating possibilities,Copy + Image,Instagram,336,12,2,0,30,78
+2025-06-04,Wednesday,Opinion Post,Common sellers issues,Copy + Image,LinkedIn,1427,28,10,2,27,59
+2025-06-04,Wednesday,Opinion Post,Common sellers issues,Copy + Image,Instagram,179,6,0,2,27,59
+2025-06-05,Thursday,News & Insights,Amazon project Bend the Curve,Copy + Image,LinkedIn,9860,127,29,9,26,45
+2025-06-06,Friday,News & Insights,Amazon Posts are out,Copy + Image,LinkedIn,1904,16,3,3,17,32
+2025-06-07,Saturday,SOP,SQR Search Query Report,Copy + Video,LinkedIn,1926,25,1,2,16,34
+2025-06-08,Sunday,Short,Contribution Hierarchy,Copy + Video,LinkedIn,1394,20,7,1,14,23
+2025-06-09,Monday,Case Study,Competitive Pricing,Copy + Image,LinkedIn,2345,36,9,1,26,49
+2025-06-10,Tuesday,Other,AI UGC and manipulative content - Industry Insider,Copy + Image,LinkedIn,1504,18,8,1,28,64
+2025-06-11,Wednesday,Service,UPC Change part 1,Copy + Image,LinkedIn,16586,183,46,21,34,93
+2025-06-12,Thursday,Personal Post,Work & Life balance,Copy + Image,LinkedIn,2483,59,12,1,44,144
+2025-06-14,Saturday,Opinion Post,Malicious competitors,Copy + Image,LinkedIn,2108,33,6,2,17,37
+2025-06-15,Sunday,Short,Rufus and selling to AI,Copy + Video,LinkedIn,1384,19,7,1,19,29
+2025-06-16,Monday,News & Insights,Surcharge waived to fulfill Walmart orders,Copy + Image,LinkedIn,5778,63,15,2,31,62
+2025-06-17,Tuesday,News & Insights,New product page,Copy + GIF,LinkedIn,2978,54,15,5,27,52
+2025-06-17,Tuesday,News & Insights,New product page,Copy + GIF,Instagram,146,3,0,0,27,52
+2025-06-18,Wednesday,News & Insights,Prime Day Reminder,Copy + Carrousel,LinkedIn,2374,38,14,3,35,73
+2025-06-19,Thursday,Event,Aspicon Virtual Submit,Copy + Image,LinkedIn,1389,32,6,0,39,64
+2025-06-20,Friday,Service,UPC Change part 2,Copy + Image,LinkedIn,41428,346,64,50,35,125
+2025-06-21,Saturday,News & Insights,Resellers reviews with Amazon Vine,Copy + Image,LinkedIn,3214,48,6,5,59,199
+2025-06-21,Saturday,News & Insights,Resellers reviews with Amazon Vine,Copy + Image,Instagram,187,5,1,2,59,199
+2025-06-23,Monday,Reminder,Aspicon Virtual Submit,Copy + Image,LinkedIn,881,21,7,0,52,93
+2025-06-24,Tuesday,SOP,CLR Category Listing Report,Copy + Video,LinkedIn,3706,65,20,7,39,80
+2025-06-24,Tuesday,SOP,CLR Category Listing Report,Copy + Video,Instagram,183,7,1,2,39,80
+2025-06-25,Wednesday,Other,Community Calls reminders,Copy + Image,LinkedIn,1450,32,7,0,32,92
+2025-06-26,Thursday,News & Insights,Frequently returned badge issues,Copy + Image,LinkedIn,1140,18,7,1,29,55
+2025-06-27,Friday,Personal Post,Birthday hike,Copy + Image,LinkedIn,4321,142,26,,34,103
+2025-06-28,Saturday,Poll,Amazon Company - Bag o' Crap,Copy + Image,LinkedIn,1606,20,10,0,26,81
+2025-06-28,Saturday,Poll,Amazon Company - Bag o' Crap,Copy + Image,Instagram,167,6,2,2,26,81
+2025-06-29,Sunday,Short,The future of discovery and consumer behavior,Copy + Video,LinkedIn,997,20,8,0,20,42
+2025-06-29,Sunday,Short,The future of discovery and consumer behavior,Copy + Video,Instagram,189,8,2,2,20,42
+2025-06-30,Monday,News & Insights,Compliance docs from compliant labs,Copy + Carrousel,LinkedIn,5440,62,23,13,28,88
+2025-07-01,Tuesday,News & Insights,Frequently returned products and Prime Day,Copy + Image,LinkedIn,1797,26,8,1,24,110
+2025-07-01,Tuesday,News & Insights,Frequently returned products and Prime Day,Copy + Image,Instagram,352,15,1,1,24,110
+2025-07-02,Wednesday,Opinion Post,Sellers VS Vendors PRIME DAY,Poll,LinkedIn,4898,22,11,0,15,64
+2025-07-03,Thursday,Personal Post,Followers Milestone Re-presentation,Copy + Image,LinkedIn,4003,142,34,,28,121
+2025-07-03,Thursday,Personal Post,Followers Milestone Re-presentation,Copy + Image,Instagram,270,10,1,1,28,121
+2025-07-04,Friday,Personal Post,4th of July,Copy + Image,LinkedIn,1522,56,5,1,19,106
+2025-07-05,Saturday,Short,Brands over Resellers points,Copy + Video,LinkedIn,1010,21,5,0,14,34
+2025-07-06,Sunday,Repost,Amazon Autos,Repost,LinkedIn,1117,20,7,0,9,34
+2025-07-07,Monday,News & Insights,GS1 certificate letter requirement,Copy + Image,LinkedIn,2323,38,59,1,23,80
+2025-07-08,Tuesday,Opinion Post,Prime Day deals,Copy + Image,LinkedIn,10829,59,19,0,24,83
+2025-07-09,Wednesday,Opinion Post,My take on supports,Copy + Image,LinkedIn,4908,20,23,1,31,118
+2025-07-10,Thursday,News & Insights,Name a brand that Clicks,Copy + Image,LinkedIn,2384,42,15,4,28,90
+2025-07-10,Thursday,News & Insights,Name a brand that Clicks,Copy + Image,Instagram,192,9,0,1,28,90
+2025-07-11,Friday,News & Insights,Is this Prime Day that good?,Copy + Image,LinkedIn,2212,29,10,4,30,62
+2025-07-12,Saturday,Personal Post,Iteration creating from the foundation,Copy + Image,LinkedIn,1003,21,8,1,23,50
+2025-07-13,Sunday,Short,Business Mindset,Copy + Image,LinkedIn,1688,31,15,1,13,40
+2025-07-13,Sunday,Short,Business Mindset,Copy + Image,Instagram,217,7,1,2,13,40
+2025-07-15,Tuesday,News & Insights,Prime Day results,Copy + Image,LinkedIn,1461,30,8,1,19,66
+2025-07-16,Wednesday,SOP,Case Opening ending in call,Copy + Video,LinkedIn,2772,40,10,0,25,52
+2025-07-17,Thursday,News & Insights,Rufus (Why Sellers Need to Think Differently About Optimization),Copy + Image,LinkedIn,1657,48,13,5,21,53
+2025-07-18,Friday,News & Insights,OpenAI take cut of ChatGPT shopping sales,Poll,LinkedIn,8184,42,20,1,24,49
+2025-07-21,Monday,Repost,News & Insights: Vendor Central Brand Tailored Promotions,Repost,LinkedIn,1463,12,5,0,14,31
+2025-07-22,Tuesday,Reminder,C6 Community Calls,Copy + Video,LinkedIn,1237,22,9,1,19,42
+2025-07-22,Tuesday,Reminder,C6 Community Calls,Copy + Video,Instagram,163,6,1,0,19,42
+2025-07-23,Wednesday,News & Insights,Amazon blockin AIs,Copy + Image,LinkedIn,856,18,7,0,17,27
+2025-07-24,Thursday,Reminder,C6 Community Calls,Copy + Image,LinkedIn,1222,25,5,0,15,37
+2025-07-24,Thursday,Reminder,C6 Community Calls,Copy + Image,Instagram,161,3,1,1,15,37
+2025-07-25,Friday,News & Insights,Customer Reviews to Voice of the Customer,Copy + Image,LinkedIn,7185,102,25,9,11,46
+2025-07-26,Saturday,Personal Post,Hiring the right person,Copy + Image,LinkedIn,1093,29,13,1,15,58
+2025-07-26,Saturday,Personal Post,Hiring the right person,Copy + Image,Instagram,289,10,2,2,15,58
+2025-07-28,Monday,News & Insights,Amazon pushing the Forum,Copy + Image,LinkedIn,2604,40,20,0,16,37
+2025-07-29,Tuesday,News & Insights,No more Amazon FBA Prep,Copy + Image,LinkedIn,11558,118,22,18,24,97
+2025-07-30,Wednesday,News & Insights,FBA West Coast Facilities & congestions,Copy + Image,LinkedIn,1648,24,13,1,21,109
+2025-07-31,Thursday,News & Insights,Flat files changes,Copy + Image,LinkedIn,4400,89,22,8,29,116
+2025-08-01,Friday,News & Insights,Price Matching and Tariffs,Copy + Image,LinkedIn,1911,34,14,3,30,73
+2025-08-02,Saturday,Opinion Post,The use of Chatgpt to save time,Copy + Image,LinkedIn,1023,16,7,0,19,35
+2025-08-04,Monday,News & Insights,Amazon Q2 Earning Call,Copy + Image,LinkedIn,1870,30,9,2,20,36
+2025-08-05,Tuesday,News & Insights,ChatGPT vs. Amazon Rufus on Prime Days,Copy + Image,LinkedIn,1869,42,15,0,27,50
+2025-08-06,Wednesday,News & Insights,Amazon AI Models for Clothing,Copy + Video,LinkedIn,1688,37,14,3,39,52
+2025-08-07,Thursday,News & Insights,Star-Only Rating Launch,Copy + Video,LinkedIn,2500,41,12,3,27,47
+2025-08-07,Thursday,News & Insights,Star-Only Rating Launch,Copy + Video,Instagram,166,6,0,2,27,47
+2025-08-08,Friday,News & Insights,GPT-5 The new era of work,Copy + Image,LinkedIn,2621,29,4,1,33,39
+2025-08-08,Friday,News & Insights,GPT-5 The new era of work,Copy + Image,Instagram,252,9,0,1,33,39
+2025-08-12,Tuesday,Opinion Post,AI Agents the new standard,Copy + Image,LinkedIn,1428,27,18,2,20,81
+2025-08-13,Wednesday,News & Insights,Prime Exclusive Deals all year,Poll,LinkedIn,4024,14,5,0,13,-20
+2025-08-14,Thursday,Event,Alibaba CoCreate Las Vegas 2025,Copy + Image,LinkedIn,3832,72,11,1,15,30
+2025-08-15,Friday,News & Insights,FBA returns evaluation & ownership settings,Copy + Image,LinkedIn,12094,145,34,22,13,63
+2025-08-15,Friday,News & Insights,FBA returns evaluation & ownership settings,Copy + Image,Instagram,363,9,0,0,13,63
+2025-08-18,Monday,News & Insights,AI agents Optimization - Paper,Copy + Video,LinkedIn,2866,42,20,5,15,42
+2025-08-18,Monday,News & Insights,AI agents Optimization - Paper,Copy + Video,Instagram,320,12,1,1,15,42
+2025-08-19,Tuesday,News & Insights,Amazon and TikTok deepen their partnership,Copy + Image,LinkedIn,2141,36,14,2,25,78
+2025-08-19,Tuesday,News & Insights,Amazon and TikTok deepen their partnership,Copy + Image,Instagram,650,22,0,1,25,78
+2025-08-20,Wednesday,Teach Me Post,Internal Attributes,Copy + Image,LinkedIn,1759,20,13,2,29,73
+2025-08-21,Thursday,Personal Post,Vanessa's Hung Website,Copy + Video,LinkedIn,2551,37,19,4,22,94
+2025-08-21,Thursday,Personal Post,Vanessa's Hung Website,Copy + Video,Instagram,206,11,0,0,22,94
+2025-08-22,Friday,News & Insights,Amazon Hear Highlights,Copy + Video,LinkedIn,1091,28,6,1,22,66
+2025-08-22,Friday,News & Insights,Amazon Hear Highlights,Copy + Video,Instagram,211,11,1,0,22,66
+2025-08-23,Saturday,News & Insights,Removal of irrelevant variation themes,Copy + Image,LinkedIn,5602,79,24,10,20,72
+2025-08-23,Saturday,News & Insights,Removal of irrelevant variation themes,Copy + Image,Instagram,75,3,1,2,20,72
+2025-08-24,Sunday,Opinion Post,Duolingo take on AI and hiring,Copy + Image,LinkedIn,702,10,5,0,21,53
+2025-08-24,Sunday,Opinion Post,Duolingo take on AI and hiring,Copy + Image,Instagram,109,3,1,2,21,53
+2025-08-25,Monday,,Variations App,Copy + Video,LinkedIn,23711,165,447,9,56,275
+2025-08-25,Monday,,Variations App,Copy + Video,Instagram,149,6,0,0,56,275
+2025-08-26,Tuesday,Event,Announcement,Copy + Image,LinkedIn,2513,31,11,1,96,361
+2025-08-27,Wednesday,Repost,News & Insight: Removal of irrelevant variation themes,Repost,LinkedIn,1268,12,17,1,35,98
+2025-08-28,Thursday,Event,Reminder,Copy + Image,LinkedIn,1761,28,17,0,24,97
+2025-08-29,Friday,News & Insights,Changes for FBA Liquidations and Donations programs,Copy + Image,LinkedIn,3530,53,14,8,30,66
+2025-08-29,Friday,News & Insights,Changes for FBA Liquidations and Donations programs,Copy + Image,Instagram,209,5,2,2,30,66
+2025-08-30,Saturday,News & Insights,Rufus can set Price Alerts,Copy + Video,LinkedIn,2615,52,16,4,22,67
+2025-09-01,Monday,Personal Post,Tips for entrepreneurs,Copy + Image,LinkedIn,1817,25,10,0,36,33
+2025-09-02,Tuesday,News & Insights,Send meltable inventory to FBA,Copy + Image,LinkedIn,1996,40,10,2,35,71
+2025-09-03,Wednesday,Event,Accelerate 2025,Copy + Image,LinkedIn,1685,49,12,1,20,36
+2025-09-03,Wednesday,Event,Accelerate 2025,Copy + Image,Instagram,141,8,0,0,20,36
+2025-09-04,Thursday,News & Insights,Reminder - Amazon drops holiday 2025 deadlines and fees,Copy + Image,LinkedIn,4601,26,6,3,24,103
+2025-09-05,Friday,News & Insights,Amazon Lens Live AI,Copy + Video,LinkedIn,946,11,3,1,23,33
+2025-09-06,Saturday,News & Insights,Amazon UK OTDR,Copy + Carrousel,LinkedIn,3139,42,10,5,0,38
+2025-09-06,Saturday,News & Insights,Amazon UK OTDR,Copy + Carrousel,Instagram,260,14,2,1,0,38
+2025-09-08,Monday,News & Insights,Tariffs drop to 30%,Copy + Image,LinkedIn,852,16,11,0,19,30
+2025-09-08,Monday,News & Insights,Tariffs drop to 30%,Copy + Image,Instagram,284,11,0,1,19,30
+2025-09-09,Tuesday,News & Insights,Amazon pulls a US no-show in Google Shopping comeback,Copy + Video,LinkedIn,4002,53,11,3,17,41
+2025-09-09,Tuesday,News & Insights,Amazon pulls a US no-show in Google Shopping comeback,Copy + Video,Instagram,124,4,0,2,17,41
+2025-09-10,Wednesday,Case Study,Having your variation automatically disconnected?,Copy + Image,LinkedIn,1562,26,9,1,26,62
+2025-09-10,Wednesday,Case Study,Having your variation automatically disconnected?,Copy + Image,Instagram,321,12,1,0,26,62
+2025-09-10,Wednesday,,Why Resellers Are Losing Ground On Amazon,Video,YouTube,559,2,0,,26,62
+2025-09-11,Thursday,Event,Top Dog,Copy + Image,LinkedIn,1621,36,11,0,23,57
+2025-09-12,Friday,News & Insights,Amazon just announced a new pilot program for Seller Central: Virtual Multipacks.,Copy + Image,LinkedIn,4366,84,21,8,16,66
+2025-09-13,Saturday,Reminder,Accelerate 2025 Seattle,Copy + Image,LinkedIn,1741,44,12,0,24,67
+2025-09-15,Monday,Reminder,Top Dog,Copy + Image,LinkedIn,859,10,6,0,37,49
+2025-09-16,Tuesday,Other,Accelerate 2025 Seattle,Copy + Image,LinkedIn,5685,112,19,0,29,61
+2025-09-17,Wednesday,News & Insights,Prime Big Deals Days,Copy + Image,LinkedIn,1147,27,8,2,30,69
+2025-09-17,Wednesday,,Amazon Cases - How to Open & Get a Fast Response,Video,YouTube,258,1,0,,30,69
+2025-09-18,Thursday,Event,Seller Fest Online,Copy + Image,LinkedIn,1203,30,4,0,16,65
+2025-09-19,Friday,News & Insights,Seller Assistant,Copy + Video,LinkedIn,5033,78,14,3,19,57
+2025-09-22,Monday,Reminder,Seller Fest Online,Copy + Image,LinkedIn,2801,39,6,0,16,133
+2025-09-22,Monday,Recap,Seller Fest Online,Copy + Image,LinkedIn,3436,62,14,3,16,133
+2025-09-23,Tuesday,Event,Accelerate’s opening sessions,Copy + Video,LinkedIn,2211,59,15,0,34,89
+2025-09-24,Wednesday,Event,Matt Kostan,Copy + Image,LinkedIn,1041,18,5,0,26,87
+2025-09-24,Wednesday,,FBA Shipping costs,Video,YouTube,1002,7,0,,26,87
+2025-09-25,Thursday,News & Insights,FBA multi-unit fulfillment fee discount,Copy + Image,LinkedIn,15644,174,29,17,21,77
+2025-09-25,Thursday,News & Insights,FBA multi-unit fulfillment fee discount,Copy + Image,Instagram,177,11,2,2,21,77
+2025-09-26,Friday,News & Insights,Amazon Creative Studio w AI,Copy + Video,LinkedIn,1463,28,7,2,42,186
+2025-09-26,Friday,News & Insights,Amazon Creative Studio w AI,Copy + Video,Instagram,130,7,0,2,42,186
+2025-09-27,Saturday,Trend,Live Translation to Amazon,Copy + Carrousel,LinkedIn,7390,80,22,3,15,112
+2025-09-29,Monday,News & Insights,Amazon end commingling program,Copy + Image,LinkedIn,5115,60,15,2,23,95
+2025-09-29,Monday,News & Insights,Amazon end commingling program,Copy + Image,Instagram,273,15,0,0,23,95
+2025-09-30,Tuesday,Teach Me Post,Amazon Restricted Keywords and Phrases / Search Terms,Copy + Image,LinkedIn,15168,120,409,3,15,234
+2025-09-30,Tuesday,Teach Me Post,Amazon Restricted Keywords and Phrases / Search Terms,Copy + Image,Instagram,504,20,0,1,15,234
+2025-10-01,Wednesday,News & Insights,Amazon trial related to Prime subscribers,Copy + Image,LinkedIn,2422,30,14,1,45,232
+2025-10-01,Wednesday,News & Insights,Amazon trial related to Prime subscribers,Copy + Image,Instagram,525,15,0,0,45,232
+2025-10-01,Wednesday,,Reselling Evolution -  Brand Management is Key for Success,Video,YouTube,787,5,0,,45,232
+2025-10-02,Thursday,News & Insights,"Multi-Channel Fulfillment expands support on SHEIN, Shopify, and Walmart",Copy + Image,LinkedIn,9372,122,18,3,20,117
+2025-10-02,Thursday,News & Insights,"Multi-Channel Fulfillment expands support on SHEIN, Shopify, and Walmart",Copy + Image,Instagram,269,9,0,1,20,117
+2025-10-03,Friday,News & Insights,Amazon and Walmart Subscriptions,Copy + Image,LinkedIn,2945,37,19,5,34,126
+2025-10-03,Friday,News & Insights,Amazon and Walmart Subscriptions,Copy + Image,Instagram,149,8,0,1,34,126
+2025-10-04,Saturday,Fun,How many events have I attended?,Copy + Vane´s photo,LinkedIn,5886,55,26,,15,86
+2025-10-06,Monday,News & Insights,"Gen AI drives a 4,700% surge in traffic to shopping sites in the US: Adobe",Copy + Image,LinkedIn,1980,27,15,4,24,93
+2025-10-07,Tuesday,News & Insights,Partial Refunds and Alexa+ Arrives,Copy + Image,LinkedIn,3828,63,16,7,25,91
+2025-10-07,Tuesday,News & Insights,Partial Refunds and Alexa+ Arrives,Copy + Image,Instagram,650,38,0,0,25,91
+2025-10-08,Wednesday,News & Insights,ChatGPTs Agentic,Copy + Image,LinkedIn,6076,76,16,10,24,117
+2025-10-08,Wednesday,News & Insights,ChatGPTs Agentic,Copy + Image,Instagram,190,9,2,0,24,117
+2025-10-08,Wednesday,,Amazon Tax Secrets - Navigate Complexities For Your Business,Video,YouTube,494,1,0,,24,117
+2025-10-09,Thursday,,Personal Post.,Copy + Vane´s photo,LinkedIn,9338,236,54,5,25,130
+2025-10-10,Friday,News & Insights,Seller Challenge,Copy + Image,LinkedIn,6934,118,18,21,27,234
+2025-10-10,Friday,News & Insights,Seller Challenge,Copy + Image,Instagram,223,12,1,1,27,234
+2025-10-11,Saturday,Fun,Gen Z's impulse buys are fueling ecommerce,Copy + Image,LinkedIn,2623,40,19,3,20,112
+2025-10-11,Saturday,Fun,Gen Z's impulse buys are fueling ecommerce,Copy + Image,Instagram,650,28,2,0,20,112
+2025-10-13,Monday,Opinion Post,My take on Q4,Copy + GIF,LinkedIn,1508,21,7,,27,114
+2025-10-14,Tuesday,News & Insights,Walmart Partners with OpenAI,Copy + Image,LinkedIn,11866,75,19,8,25,48
+2025-10-15,Wednesday,News & Insights,New Manage All Inventory Experience,Copy + Carrousel,LinkedIn,2461,28,10,3,51,110
+2025-10-15,Wednesday,,Amazon Algorithm - How Customer Interaction Drives Sales,Video,YouTube,547,2,0,,51,110
+2025-10-16,Thursday,Reminder,Amazon Adds Holiday Delivery Surcharges,Copy + Carrousel,LinkedIn,2638,41,13,4,23,87
+2025-10-17,Friday,News & Insights,2026 Updates to US Referral and Fulfillment by Amazon Fees,Copy + Carrousel,LinkedIn,3337,43,11,4,16,54
+2025-10-18,Saturday,Opinion Post,Prime Day,Poll,LinkedIn,5147,31,5,2,15,59
+2025-10-20,Monday,News & Insights,Returns window for holiday sales extended,Copy + Image,LinkedIn,2834,32,14,3,7,57
+2025-10-21,Tuesday,News & Insights,FBM+ ship,Copy + Image,LinkedIn,7785,96,34,13,30,74
+2025-10-22,Wednesday,Teach Me Post,Price Issues: Your FAQ Guide,Copy + Image,LinkedIn,6760,45,111,2,32,166
+2025-10-22,Wednesday,Teach Me Post,Price Issues: Your FAQ Guide,Copy + Image,Instagram,356,15,0,1,32,166
+2025-10-22,Wednesday,,Amazon Listing Optimization - AI Strategy for Higher Rankings,Video,YouTube,322,2,0,,32,166
+2025-10-23,Thursday,Recap,Amazon Accelerate Deep Dives – Global Selling: Expanding to the UK + EU,Copy + Image,LinkedIn,2876,60,13,2,26,139
+2025-10-24,Friday,Event,Make a questions for the call,Copy + Image,LinkedIn,903,6,2,,13,54
+2025-10-24,Friday,Event,Make a questions for the call,Copy + Image,Instagram,494,22,2,2,13,54
+2025-10-25,Saturday,Fun,Screenshot is the new like,Copy + Image,LinkedIn,1490,26,14,2,16,45
+2025-10-27,Monday,News & Insights,Amazon Ads recognized misspelled brand names,Copy + Carrousel,LinkedIn,3391,50,17,6,15,38
+2025-10-28,Tuesday,Reminder,Community Call: Make a questions for the call,Copy + Image,LinkedIn,1128,17,9,,15,59
+2025-10-29,Wednesday,News & Insights,Understanding Amazon Buy Box Suppression + C6,Copy + Image,LinkedIn,2645,36,17,4,16,54
+2025-10-29,Wednesday,,The Rising Importance of Compliance for Amazon Sellers,Video,YouTube,273,1,0,,16,54
+2025-10-30,Thursday,Reminder,Community Call: Make a questions for the call,Copy + Image,LinkedIn,988,20,8,,19,50
+2025-10-31,Friday,News & Insights,Amazon Enhance Listing with AI,Copy + Image,LinkedIn,1681,17,10,2,20,31
+2025-10-31,Friday,News & Insights,Amazon Enhance Listing with AI,Copy + Image,Instagram,314,8,0,0,20,31
+2025-11-03,Monday,News & Insights,"Amazon's new AI-powered ""Help me decide""",Copy + Carrousel,LinkedIn,2483,28,17,,10,32
+2025-11-04,Tuesday,,AMAZON Q3,Copy + Carrousel,LinkedIn,1827,31,11,2,17,53
+2025-11-05,Wednesday,News & Insights,EU Compliance Pay on Behalf Update (UK + IT),Copy + Carrousel,LinkedIn,2741,46,11,5,13,58
+2025-11-05,Wednesday,News & Insights,EU Compliance Pay on Behalf Update (UK + IT),Copy + Carrousel,Instagram,162,7,0,0,13,58
+2025-11-05,Wednesday,,Amazon AI Secrets - Optimize Listings For More Sales,Video,YouTube,519,2,0,,13,58
+2025-11-06,Thursday,Event,The 25 year anniversary,Copy + Image,LinkedIn,5036,87,11,,16,80
+2025-11-07,Friday,News & Insights,Amazon Rufus on track for $10 billion in sales,Copy + Image,LinkedIn,731,15,6,1,12,54
+2025-11-07,Friday,News & Insights,Amazon Rufus on track for $10 billion in sales,Copy + Image,Instagram,548,18,2,0,12,54
+2025-11-10,Monday,Recap,Amazon Accelerate Deep Dives - Creating Winning Products in Amazon’s Stores: Post-listing,Copy + Image,LinkedIn,2435,51,12,4,10,46
+2025-11-10,Monday,Recap,Amazon Accelerate Deep Dives - Creating Winning Products in Amazon’s Stores: Post-listing,Copy + Image,Instagram,466,26,0,0,10,46
+2025-11-11,Tuesday,Teach Me Post,Most Common Flat File Errors,Copy + Carrousel,LinkedIn,1551,36,15,5,12,46
+2025-11-12,Wednesday,SOP,Merging Duplicate ASIN,Copy + Image,LinkedIn,2653,49,15,6,12,59
+2025-11-13,Thursday,Event,UnBoxed Amazon - ADS agent,Copy + Image,LinkedIn,4315,65,12,11,13,58
+2025-11-13,Thursday,Event,UnBoxed Amazon - ADS agent,Copy + Image,Instagram,119,7,0,0,13,58
+2025-11-14,Friday,Event,UnBoxed Amazon - Bids for Prompts,Copy + Carrousel,LinkedIn,1001,19,9,2,25,71
+2025-11-17,Monday,Insider Post,New attribute requirements for jewelry listings,Copy + Image,LinkedIn,1311,39,14,1,9,78
+2025-11-18,Tuesday,Insider Post,Rufus as Agent on the sidebar,Copy + Video,LinkedIn,3114,58,22,1,21,50
+2025-11-18,Tuesday,Insider Post,Rufus as Agent on the sidebar,Copy + Video,Instagram,298,13,1,0,21,50
+2025-11-19,Wednesday,Insider Post,Amazon Accelerate Deep Dives - AI Customer Personas,Copy + Image,LinkedIn,1560,33,13,3,15,72
+2025-11-19,Wednesday,Insider Post,Amazon Accelerate Deep Dives - AI Customer Personas,Copy + Image,Instagram,135,7,0,2,15,72
+2025-11-20,Thursday,Other,Maintain a good Account Health Rating during the holiday season,Copy + Image,LinkedIn,1090,29,15,0,21,59
+2025-11-21,Friday,BTS Post,"We were taught to prevent, but no one taught us the value of reacting.",Copy + Image,LinkedIn,1082,22,7,0,23,36
+2025-11-24,Monday,Teach Me Post,Mind Map to Contact Seller Support,Copy + Image,LinkedIn,3398,43,90,0,11,54
+2025-11-25,Tuesday,Insider Post,New Returns and Recovery Dashboard,Copy + Image,LinkedIn,2908,55,12,1,14,97
+2025-11-25,Tuesday,Insider Post,New Returns and Recovery Dashboard,Copy + Image,Instagram,305,17,0,0,14,97
+2025-11-26,Wednesday,Insider Post,Intent and the rufus capabilities,Copy + Image,LinkedIn,1143,37,11,2,18,87
+2025-11-26,Wednesday,,Target Your Ideal Customer for Success,Video,YouTube,578,2,0,,18,87
+2025-11-27,Thursday,,Thanksgiving,Copy + Vane´s photo,LinkedIn,1000,34,4,0,13,56
+2025-11-28,Friday,Insider Post,Amazon Accelerate Deep Dives - Creating Winning Products in Amazon's Stores: Pre-listing,Copy + Image,LinkedIn,827,26,16,2,16,68
+2025-11-29,Saturday,Insider Post,Rufus intent when finding a product,Copy + Image,LinkedIn,757,21,11,0,18,48
+2025-11-29,Saturday,Insider Post,Rufus intent when finding a product,Copy + Image,Instagram,278,13,2,1,18,48
+2025-12-01,Monday,Insider Post,Latest Black Friday Statistics 2025,Copy + Image,LinkedIn,923,22,6,0,11,40
+2025-12-02,Tuesday,Teach Me Post,Dissolved Variations,Copy + Image,LinkedIn,3326,51,88,3,25,41
+2025-12-03,Wednesday,,Amazon SEO-AI - Reverse Engineer Listings for HUGE Sales,Video,YouTube,382,2,0,,,
+2025-12-04,Thursday,Insider Post,Amazon Accelerate Deep Dives - Revolutionizing Seller Logistics with AGL,Copy + Image,LinkedIn,1179,29,8,5,20,38
+2025-12-05,Friday,Insider Post,Assess new brand names with Brand Name Evaluator,Copy + Image,LinkedIn,1202,29,10,3,22,54
+2025-12-06,Saturday,,Personal - Letting go of control,Copy + Image,LinkedIn,1941,65,12,1,14,41
+2025-12-06,Saturday,,Personal - Letting go of control,Copy + Image,Instagram,153,3,1,0,14,41
+2025-12-07,Sunday,,Personal - Unfolding,Copy + Image,LinkedIn,2988,104,30,1,12,84
+2025-12-08,Monday,,Personal/ Being Human in an AI World,Copy + Image,LinkedIn,894,26,5,0,19,94
+2025-12-08,Monday,,Personal/ Being Human in an AI World,Copy + Image,Instagram,88,3,2,0,19,94
+2025-12-09,Tuesday,,Personal / Dubai + Fivecast,Copy + Image,LinkedIn,3462,137,21,0,0,104
+2025-12-09,Tuesday,,Personal / Dubai + Fivecast,Copy + Image,Instagram,179,5,1,1,0,104
+2025-12-10,Wednesday,OSS Lab,First Post for Launching,Copy + Image,LinkedIn,1246,37,16,2,22,100
+2025-12-10,Wednesday,,Future of eCommerce - Audience is the NEW Keyword,Video,YouTube,482,3,0,,22,100
+2025-12-11,Thursday,Insider Post,Seller Alerts,Copy + Image,LinkedIn,1678,33,12,3,20,77
+2025-12-11,Thursday,Insider Post,Seller Alerts,Copy + Image,Instagram,407,13,1,0,20,77
+2025-12-12,Friday,Insider Post,Brand being on the third space,Copy + Image,LinkedIn,501,16,8,1,12,59
+2025-12-12,Friday,Insider Post,Brand being on the third space,Copy + Image,Instagram,265,14,0,1,12,59
+2025-12-15,Monday,OSS Lab,Second Post,Copy + Image,LinkedIn,888,29,12,0,5,19
+2025-12-16,Tuesday,Insider Post,2025 End of Comimingling,Copy + Image,LinkedIn,581,19,9,0,10,49
+2025-12-17,Wednesday,Insider Post,Amazon Now,Copy + Video,LinkedIn,956,21,10,1,13,41
+2025-12-17,Wednesday,,Amazon: Find Your Ideal Audience For Better Sales,Video,YouTube,468,2,0,,13,41
+2025-12-17,Wednesday,,Amazon SEO - Master Listing Images & AI for Traffic,Video,YouTube,383,2,0,,13,41
+2025-12-18,Thursday,Insider Post,View customer return insights in Product Recommendations,Copy + Image,LinkedIn,753,24,14,0,21,44
+2025-12-19,Friday,,John Aspinall,Copy + Image,LinkedIn,835,24,6,0,15,52
+2025-12-19,Friday,Insider Post,The Shape of Media Consumption In 2026 Our attention deficit is breaking advertising.,Copy + GIF,LinkedIn,363,8,5,0,15,52
+2025-12-19,Friday,,John Aspinall,Copy + Image,Instagram,403,21,0,1,15,52
+2025-12-21,Sunday,OSS Lab,LinkedIn post for case 2,Copy + Image,LinkedIn,1036,20,9,2,10,14
+2025-12-22,Monday,BTS Post,Carbon6 over,Copy + Image,LinkedIn,4703,170,26,1,9,106
+2025-12-23,Tuesday,Insider Post,Alexa Plus’ website is live for some users,Copy + Image,LinkedIn,601,16,9,0,13,72
+2025-12-23,Tuesday,Insider Post,Alexa Plus’ website is live for some users,Copy + Image,Instagram,183,8,1,0,13,72
+2025-12-24,Wednesday,Insider Post,Rufus moved closer to Cart,Copy + Image,LinkedIn,5747,50,27,3,18,65
+2025-12-24,Wednesday,Insider Post,Rufus moved closer to Cart,Copy + Image,Instagram,335,7,0,2,18,65
+2025-12-25,Thursday,BTS Post,Vanessa's Christmas,Copy + Image,LinkedIn,822,42,10,0,9,67
+2025-12-26,Friday,Insider Post,What Black Friday reveals about how LLMs understand ecommerce,Copy + Image,LinkedIn,678,31,14,1,13,76
+2025-12-26,Friday,Insider Post,What Black Friday reveals about how LLMs understand ecommerce,Copy + Image,Instagram,208,11,2,1,13,76
+2025-12-29,Monday,OSS Lab,LinkedIn Post for case 3,Copy + Image,LinkedIn,917,19,11,2,9,27
+2025-12-30,Tuesday,BTS Post,December reset,Copy + Image,LinkedIn,369,15,8,1,9,45
+2025-12-30,Tuesday,BTS Post,December reset,Copy + Image,Instagram,188,8,2,2,9,45
+2025-12-31,Wednesday,Personal Post,Touching grass and socializing,Copy + Image,LinkedIn,2916,59,21,1,9,73
+2025-12-31,Wednesday,,Strategies from Top Sellers,Video,YouTube,619,3,0,,9,73
+2026-01-01,Thursday,BTS Post,"New Year, New Me - From Hustle Culture to Humanity Culture",Copy + Image,LinkedIn,1256,77,20,0,8,71
+2026-01-02,Friday,Insider Post,A+ Content Recommendations,Copy + Image,LinkedIn,,,,,6,87
+2026-01-03,Saturday,Insider Post,Self-Attestation Document Requirements,Copy + Image,LinkedIn,,,,,14,62
+2026-01-05,Monday,OSS Lab,LinkedIn Post for case 4,Copy + Image,LinkedIn,,,,,8,35
+2026-01-07,Wednesday,Insider Post,The 5 strategies retailers are implementing,Copy + Image,LinkedIn,,,,,,
+2026-01-07,Wednesday,,Massive Seller Market -  Why Competition Doesn't Matter,Video,YouTube,427,2,0,,,
+2026-01-08,Thursday,Insider Post,Update on how reviews work across variations,Copy + Image,LinkedIn,,,,,,
+2026-01-10,Saturday,Insider Post,Vendor supply chain Update,Copy + Image,LinkedIn,,,,,,
+2026-01-13,Tuesday,React Post,Prepaid return labels required for high-value items starting February 8,Copy + Image,LinkedIn,,,,,,
+2026-01-14,Wednesday,Insider Post,Dietary supplements at risk,Copy + Image,LinkedIn,,,,,,
+2026-01-14,Wednesday,,Why GS1 UPCs Are Non-Negotiable for Amazon Sellers,Video,YouTube,346,2,0,,,
+2026-01-15,Thursday,Insider Post,My 2026 predictions,Copy + Image,LinkedIn,,,,,,
+2026-01-16,Friday,React Post,How Walmart is using AI,Copy + Image,LinkedIn,,,,,,
+2026-01-17,Saturday,Insider Post,Ambient AI and the Rise of the Invisible Storefront,Copy + Image,LinkedIn,,,,,,
+2026-01-18,Sunday,OSS Lab,LinkedIn Post for case 6,Copy + Image,LinkedIn,,,,,,
+2026-01-20,Tuesday,Insider Post,Google Universal Commerce Protocol: IA en e-commerce (UCP),Copy + Image,LinkedIn,,,,,,
+2026-01-21,Wednesday,Insider Post,Beta: Shop from other sides Update,Copy + Image,LinkedIn,,,,,,
+2026-01-21,Wednesday,,Monetizing Mental Capital - Entrepreneur's Biggest Challenge,Video,YouTube,484,2,0,,,
+2026-01-22,Thursday,React Post,Amazon Vine eligibility tab,Copy + Image,LinkedIn,,,,,,
+2026-01-23,Friday,Insider Post,TikTok Shop RIP seller-fulfilled shipping,Copy + Image,LinkedIn,,,,,,
+2026-01-24,Saturday,Opinion Post,The good and bad news about AI copywriting,Copy + Image,LinkedIn,,,,,,
+2026-01-27,Tuesday,OSS Lab,LinkedIn Post for case 7,Copy + Image,LinkedIn,,,,,,
+2026-01-28,Wednesday,React Post,Amazon Restricts GS1 Barcode Use for Non–Brand Registered Seller,Copy + Image,LinkedIn,,,,,,
+2026-01-28,Wednesday,,Amazon Compliance - Essential Seller Rules,Video,YouTube,234,1,0,,,
+2026-01-29,Thursday,Insider Post,Google Universal Commerce Protocol: IA en e-commerce (UCP) Part 2,Copy + Image,LinkedIn,,,,,,
+2026-02-01,Sunday,OSS Lab,LinkedIn Post for case 8,Copy + Image,LinkedIn,,,,,,
+2026-02-03,Tuesday,React Post,Co-Brand Relationships,Copy + Image,LinkedIn,,,,,,
+2026-02-04,Wednesday,React Post,Introducing Location-Based shipping settings,Copy + Image,LinkedIn,,,,,,
+2026-02-04,Wednesday,,Amazon AI - Analyzing Images with Context & Accuracy,Video,YouTube,368,3,0,,,
+2026-02-06,Friday,Insider Post,Top Consumer Trends 2026: Market Research & Insights Brands Need to Build Winning Strategies,Copy + Image,LinkedIn,,,,,,
+2026-02-08,Sunday,OSS Lab,Repost case 8,Repost,LinkedIn,,,,,,
+2026-02-09,Monday,OSS Lab,LinkedIn Post for case 9 + Valentines Gift,Copy + Image,LinkedIn,,,,,,
+2026-02-10,Tuesday,Insider Post,Q4 2025 Report,Copy + Image,LinkedIn,,,,,,
+2026-02-11,Wednesday,React Post,Receive discounted MCF fees and FBA credits,Copy + Image,LinkedIn,,,,,,
+2026-02-11,Wednesday,,Amazon Innovation - Don't Fear the Change,Video,YouTube,418,2,0,,,
+2026-02-12,Thursday,React Post,Flat file new version is now live,Copy + Image,LinkedIn,,,,,,
+2026-02-13,Friday,Insider Post,SP-API pricing announcement,Copy + Image,LinkedIn,,,,,,
+2026-02-15,Sunday,OSS Lab,Repost case 9,Repost,LinkedIn,,,,,,
+2026-02-16,Monday,Insider Post,ChatGPT's 4% Fee Confirms Marketplace Economics,Copy + Image,LinkedIn,,,,,,
+2026-02-17,Tuesday,OSS Lab,LinkedIn Post for case 10,Copy + Image,LinkedIn,,,,,,
+2026-02-18,Wednesday,Insider Post,Amazon Is Placing Sponsored Products Inside Rufus Conversations,Copy + Image,LinkedIn,,,,,,
+2026-02-18,Wednesday,,Amazon Account Management - Why It's Crucial for Sellers,Video,YouTube,284,1,0,,,
+2026-02-19,Thursday,Insider Post,Shoppable Collections are being removed,Copy + Image,LinkedIn,,,,,,
+2026-02-20,Friday,React Post,Amazon’s Big Spring Sale might be coming!,Copy + Image,LinkedIn,,,,,,
+2026-02-22,Sunday,OSS Lab,Repost case 10,Repost,LinkedIn,,,,,,
+2026-02-24,Tuesday,OSS Lab,LinkedIn Post for case 11,Copy + Image,LinkedIn,,,,,,
+2026-02-25,Wednesday,React Post,"Business Solutions Agreement  effective March 4, 2026",Copy + Image,LinkedIn,,,,,,
+2026-02-25,Wednesday,,Everything that happens in an account impacts everything else,Video,YouTube,488,1,0,,,
+2026-02-27,Friday,React Post,Address your listing violation,Copy + Image,LinkedIn,,,,,,
+2026-03-01,Sunday,OSS Lab,Repost case 11,Repost,LinkedIn,,,,,,
+2026-03-02,Monday,Insider Post,Amazon “Auto Buy” for Prime-Eligible Offers,Copy + Image,LinkedIn,,,,,,
+2026-03-03,Tuesday,OSS Lab,LinkedIn Post for case 12,Copy + Image,LinkedIn,,,,,,
+2026-03-04,Wednesday,,How to Thrive Amid Constant Change on Amazon,Video,YouTube,995,6,0,,,
+2026-03-05,Thursday,Insider Post,Flat Files Update reminder + client,Copy + Image,LinkedIn,,,,,,
+2026-03-06,Friday,Insider Post,AI Optimization Fails - How to avoid the trap (Tag: Amy Wees),Copy + Image,LinkedIn,,,,,,
+2026-03-08,Sunday,OSS Lab,Repost case 12,Repost,LinkedIn,,,,,,
+2026-03-09,Monday,Insider Post,Upload Content listing per listing  vs. Flat Files,Copy + Image,LinkedIn,,,,,,
+2026-03-10,Tuesday,OSS Lab,LinkedIn Post for case 13,Copy + Image,LinkedIn,,,,,,
+2026-03-11,Wednesday,Insider Post,NARF Program,Copy + Image,LinkedIn,,,,,,
+2026-03-11,Wednesday,,Amazon Image Secrets - Boost Sales With Lifestyle Photos,Video,YouTube,591,2,0,,,
+2026-03-13,Friday,Insider Post,How businesses are manipulating ChatGPT results,Copy + Image,LinkedIn,,,,,,
+2026-03-15,Sunday,OSS Lab,Repost case 13,Repost,LinkedIn,,,,,,
+2026-03-16,Monday,Insider Post,Vanessa's speaker European Seller Conference,Copy + Image,LinkedIn,,,,,,
+2026-03-17,Tuesday,OSS Lab,LinkedIn Post for case 14 + St Patricks Day,Copy + Image,LinkedIn,,,,,,
+2026-03-18,Wednesday,,Mastering Catalog Building - SKU Conventions for Multiple Marketplaces,Video,YouTube,946,5,0,,,
+2026-03-19,Thursday,React Post,Meltable season by April 20 2026,Copy + Image,LinkedIn,,,,,,
+2026-03-22,Sunday,OSS Lab,Repost case 14,Repost,LinkedIn,,,,,,
+2026-03-23,Monday,Insider Post,Amazon's Contributions Privilege + Error 8541,Copy + Image,LinkedIn,,,,,,
+2026-03-24,Tuesday,OSS Lab,LinkedIn Post for case 15,Copy + Image,LinkedIn,,,,,,
+2026-03-25,Wednesday,,Essential Strategies for Account Health - Images,Video,YouTube,485,2,0,,,
+2026-03-27,Friday,Insider Post,TikTok Shop Is Amazon’s Most Powerful Commerce Demand Engine,Copy + Image,LinkedIn,,,,,,
+2026-03-28,Saturday,React Post,Amazon plans to move Prime Day event to June from July,Copy + Image,LinkedIn,,,,,,
+2026-03-29,Sunday,OSS Lab,Repost case 15,Repost,LinkedIn,,,,,,
+2026-03-30,Monday,React Post,New version widget in Amazon Seller Central,Copy + Image,LinkedIn,,,,,,
+2026-03-31,Tuesday,OSS Lab,LinkedIn Post for case 16,Copy + Image,LinkedIn,,,,,,
+2026-04-01,Wednesday,,Why You Should Clean Up Old SKUs to Avoid Amazon Account Risks,Video,YouTube,504,3,0,,,
+2026-04-02,Thursday,Insider Post,Amazon update Fuel and logistics-related surcharge,Copy + Image,LinkedIn,,,,,,
+2026-04-04,Saturday,Insider Post,Upcoming Improvements to Reference Pricing,Copy + Image,LinkedIn,,,,,,
+2026-04-05,Sunday,OSS Lab,Repost case 16,Repost,LinkedIn,,,,,,
+2026-04-06,Monday,Insider Post,MCF and Buy with Prime packaging updates,Copy + Image,LinkedIn,,,,,,
+2026-04-07,Tuesday,OSS Lab,LinkedIn Post for hard limit case,Copy + Image,LinkedIn,,,,,,
+2026-04-08,Wednesday,Insider Post,Amazon says Auto Buy saves shoppers 20% per purchase,Copy + Image,LinkedIn,,,,,,
+2026-04-08,Wednesday,,E-Commerce Data Revolution Explained,Video,YouTube,730,5,0,,,
+2026-04-09,Thursday,Insider Post,Credit Cards are being banned from Amazon Seller accounts April 15th,Copy + Image,LinkedIn,,,,,,
+2026-04-10,Friday,Insider Post,Prime Deals fees update and dates,Copy + Image,LinkedIn,,,,,,
+2026-04-12,Sunday,OSS Lab,Repost hard limit case,Repost,LinkedIn,,,,,,
+2026-04-13,Monday,Insider Post,Discover Unmet Demand Beta,Copy + Image,LinkedIn,,,,,,
+2026-04-14,Tuesday,OSS Lab,LinkedIn Post for case 17,Copy + Image,LinkedIn,,,,,,
+2026-04-15,Wednesday,Insider Post,CEO Andy Jassy shares 3 ways Amazon is innovating to make customers’ lives easier and better,Copy + Image,LinkedIn,,,,,,
+2026-04-15,Wednesday,,Customer Service - Get Real Answers & Solutions,Video,YouTube,754,3,0,,,
+2026-04-19,Sunday,OSS Lab,Repost case 17,Repost,LinkedIn,,,,,,
+2026-04-20,Monday,React Post,AI-powered Enhance Listings in Manage Inventory,Copy + Image,LinkedIn,,,,,,
+2026-04-21,Tuesday,OSS Lab,LinkedIn Post for case 18,Copy + Image,LinkedIn,,,,,,
+2026-04-22,Wednesday,React Post,Amazon launched “Tell us about you” feature in Rufus,Copy + Image,LinkedIn,,,,,,
+2026-04-22,Wednesday,,Amazon Principles Sellers Should Consider,Video,YouTube,494,3,0,,,
+2026-04-23,Thursday,Insider Post,"Flat File Workflow in the Age of AI: Clean Data, Faster Operations",Copy + Image,LinkedIn,,,,,,
+2026-04-26,Sunday,OSS Lab,Repost case 18,Repost,LinkedIn,,,,,,
+2026-04-27,Monday,Insider Post,Which Consumers Will Embrace Agentic Commerce?,Copy + Image,LinkedIn,,,,,,
+2026-04-28,Tuesday,OSS Lab,LinkedIn Post for case 19,Copy + Image,LinkedIn,,,,,,
+2026-04-29,Wednesday,,"Adopt Early, Stay Curious",Video,YouTube,240,1,0,,,
+2026-04-30,Thursday,Insider Post,California just sued Amazon for price-fixing.,Copy + Image,LinkedIn,,,,,,
+2026-05-03,Sunday,OSS Lab,Repost case 19,Repost,LinkedIn,,,,,,
+2026-05-04,Monday,React Post,Amazon Q1,Copy + Image,LinkedIn,,,,,,
+2026-05-05,Tuesday,OSS Lab,LinkedIn Post for case 20,Copy + Image,LinkedIn,,,,,,
+2026-05-06,Wednesday,React Post,High Price Warning,Copy + Image,LinkedIn,,,,,,
+2026-05-06,Wednesday,,Team Dynamics - Hiring the Right People for Success,Video,YouTube,482,2,0,,,
+2026-05-07,Thursday,Insider Post,"AI advantage isn’t in the tools, it’s in the Infrastructure",Copy + Image,LinkedIn,,,,,,
+2026-05-08,Friday,React Post,Amazon Seller -Sold by History,Copy + Image,LinkedIn,,,,,,
+2026-05-09,Saturday,React Post,PRIME Day dates (reminder),Copy + Image,LinkedIn,,,,,,
+2026-05-10,Sunday,OSS Lab,Repost case 20,Repost,LinkedIn,,,,,,
+2026-05-11,Monday,Insider Post,Rufus premade inputs/questions on the PDP,Copy + Image,LinkedIn,,,,,,
+2026-05-12,Tuesday,OSS Lab,LinkedIn Post for case 21,Copy + Image,LinkedIn,,,,,,
+2026-05-13,Wednesday,,Amazon Changes - Profitability may be affected,Video,YouTube,708,2,0,,,
+2026-05-14,Thursday,Insider Post,Alexa+ becomes Rufus / Amazon AI,Copy + Image,LinkedIn,,,,,,
+2026-05-14,Thursday,,Why Comfort Kills Your Business,Video,YouTube,526,2,0,,,
+2026-05-15,Friday,Opinion Post,Data Integrity on Amazon,Copy + Image,LinkedIn,,,,,,
+2026-05-17,Sunday,OSS Lab,Repost case 21,Repost,LinkedIn,,,,,,
+2026-05-18,Monday,Insider Post,Deeper look at product details and compliance data,Copy + Image,LinkedIn,,,,,,
+2026-05-19,Tuesday,OSS Lab,LinkedIn Post for case 22,Copy + Image,LinkedIn,,,,,,
+2026-05-20,Wednesday,Insider Post,Alexa for shopping functions (implications for sellers),Copy + Image,LinkedIn,,,,,,
+2026-05-21,Thursday,Insider Post,Return Settings for returnless replacements,Copy + Image,LinkedIn,,,,,,
+2026-05-23,Saturday,OSS Lab,Repost case 22,Repost,LinkedIn,,,,,,
+2026-05-25,Monday,Insider Post,AI is starting to decide when people buy,Copy + Image,LinkedIn,,,,,,
+2026-05-26,Tuesday,OSS Lab,LinkedIn Post for case 23,Copy + Image,LinkedIn,,,,,,
+2026-05-29,Friday,Insider Post,OpenAI connection with other retailers,Copy + Image,LinkedIn,,,,,,
+2026-05-31,Sunday,OSS Lab,Repost case 23,Repost,LinkedIn,,,,,,
+2026-06-01,Monday,React Post,Fake coupon,Copy + Image,LinkedIn,,,,,,
+2026-06-02,Tuesday,OSS Lab,LinkedIn Post for case 24,Copy + Image,LinkedIn,,,,,,
+2026-06-03,Wednesday,React Post,Amazon sued over Subscribe § Save feature,Copy + Image,LinkedIn,,,,,,
+2026-06-04,Thursday,Insider Post,Shop Smarter during PRIME Day,Copy + Image,LinkedIn,,,,,,
+2026-06-07,Sunday,OSS Lab,Repost case 24,Repost,LinkedIn,,,,,,
+2026-06-09,Tuesday,OSS Lab,LinkedIn Post for case 25,Copy + Image,LinkedIn,,,,,,
+2026-06-10,Wednesday,Insider Post,Larger Brand Placement on Product Pages,Copy + Image,LinkedIn,,,,,,
+2026-06-11,Thursday,Insider Post,Update to Listing Titles by AI,Copy + Image,LinkedIn,,,,,,
+2026-06-13,Saturday,Recap,OSS LAB WEBINAR #1,,LinkedIn,,,,,,
+2026-06-14,Sunday,OSS Lab,Repost case 25,Repost,LinkedIn,,,,,,
+2026-06-15,Monday,Insider Post,Title limits are making backend data critical,Copy + Image,LinkedIn,,,,,,
+2026-06-16,Tuesday,Insider Post,Amazon just removed the last tool left that kept negative reviews from tanking your listing,Copy + Image,LinkedIn,,,,,,
+2026-06-17,Wednesday,OSS Lab,LinkedIn Post for case 26,Copy + Image,LinkedIn,,,,,,
+2026-06-18,Thursday,Insider Post,Amazon has introduced a new AI disclosure step for A+ Content and Brand Story images,Copy + Image,LinkedIn,,,,,,
+2026-06-19,Friday,Insider Post,Amazon Expands Returns With Instant Product Exchanges,Copy + Image,LinkedIn,,,,,,
+2026-06-21,Sunday,OSS Lab,Repost case 26,Repost,LinkedIn,,,,,,
+2026-06-22,Monday,React Post,Prime Day prediction,Copy + Image,LinkedIn,,,,,,
+2026-06-24,Wednesday,OSS Lab,LinkedIn Post for AMZ Essential #027,Copy + Image,LinkedIn,,,,,,
+2026-06-26,Friday,Insider Post,Changes in one Amazon marketplace affect your listings in another,Copy + Image,LinkedIn,,,,,,
+2026-06-28,Sunday,OSS Lab,Repost amz essential 27,Repost,LinkedIn,,,,,,
+2026-06-29,Monday,Insider Post,10 ecommerce trends that are defining 2026 for online retailers,Copy + Image,LinkedIn,,,,,,
+2026-06-30,Tuesday,OSS Lab,LinkedIn Post for case #028,Copy + Image,LinkedIn,,,,,,
+2026-07-01,Wednesday,Insider Post,U.S. Prime Day 2026 forecast $26.3B and growing,Copy + Image,LinkedIn,,,,,,
+2026-07-02,Thursday,React Post,Review now in search?,Copy + Image,LinkedIn,,,,,,
+2026-07-03,Friday,Insider Post,The End of Impulse Purchases - Amazon approach,Copy + Image,LinkedIn,,,,,,
+2026-07-04,Saturday,Insider Post,Amazon Expands New Selection Program for 2026,Copy + Image,LinkedIn,,,,,,
+2026-07-05,Sunday,OSS Lab,Repost case 28,Repost,LinkedIn,,,,,,
+2026-07-06,Monday,Insider Post,Amazon's Virtual Multipacks (VMPs) Are Coming by the End of the Month,Copy + Image,LinkedIn,,,,,,
+2026-07-07,Tuesday,Insider Post,Updates to Featured Offer eligibility requirements,Copy + Image,LinkedIn,,,,,,
+2026-07-08,Wednesday,OSS Lab,LinkedIn Post for case #029,Copy + Image,LinkedIn,,,,,,
+2026-07-09,Thursday,Opinion Post,Amazon needs to bring back the two-day Prime Day,Copy + Image,LinkedIn,,,,,,
+2026-07-10,Friday,React Post,Create images with Alexa for shopping,Copy + Image,LinkedIn,,,,,,
+2026-07-12,Sunday,OSS Lab,Repost case 29,Repost,LinkedIn,,,,,,
+2026-07-13,Monday,Insider Post,Amazon Launches New AI-Powered Visual Shopping Features,Copy + Image,LinkedIn,,,,,,
+2026-07-14,Tuesday,Insider Post,The End of Impulse Purchases - Part 2 - General Approach,Copy + Image,LinkedIn,,,,,,
+2026-07-15,Wednesday,React Post,New business delivery requirement for seller-fulfilled shipments,Copy + Image,LinkedIn,,,,,,
+2026-07-16,Thursday,OSS Lab,LinkedIn Post for case #030,Copy + Image,LinkedIn,,,,,,
+2026-07-17,Friday,Insider Post,On Amazon Is Expanding AI Image Analysis,Copy + Image,LinkedIn,,,,,,
+2026-07-19,Sunday,OSS Lab,Repost case 30,Repost,LinkedIn,,,,,,
+2026-07-20,Monday,React Post,"Holiday 2026: Same fees, same eligibility, earlier deadlines",Copy + Image,LinkedIn,,,,,,
+2026-07-21,Tuesday,OSS Lab,LinkedIn Post for case #031,Copy + Image,LinkedIn,,,,,,
+2026-07-22,Wednesday,Opinion Post,Barilla's playlist,Copy + Image,LinkedIn,,,,,,
+2026-07-23,Thursday,React Post,"Alexa for Shopping is now surfacing an ""AI Overview"" for broad category searches in the desktop sidebar",Copy + Image,LinkedIn,,,,,,
+2026-07-25,Saturday,React Post,Seller Central podcasts,Copy + Image,LinkedIn,,,,,,
+2026-07-26,Sunday,OSS Lab,Repost case 31,Repost,LinkedIn,,,,,,
+2026-07-27,Monday,Insider Post,Amazon asks sellers to disclose AI-generated A+ content images,Copy + Image,LinkedIn,,,,,,
+2026-07-28,Tuesday,OSS Lab,LinkedIn Post for case #032,Copy + Image,LinkedIn,,,,,,
+2026-07-29,Wednesday,Insider Post,Validate Products Idea Program,Copy + Image,LinkedIn,,,,,,
+2026-07-31,Friday,Insider Post,Amazon Q2,Copy + Image,LinkedIn,,,,,,
+2026-08-03,Monday,Insider Post,Answers to your product title update questions,Copy + Image,LinkedIn,,,,,,
+2026-08-04,Tuesday,OSS Lab,LinkedIn Post for case #033,Copy + Image,LinkedIn,,,,,,
+2026-08-06,Thursday,Insider Post,Choosing effort in an effortless world,Copy + Image,LinkedIn,,,,,,
+2026-08-07,Friday,Insider Post,"Andy Jassy on Amazon Stores growth, delivery speed, and AI shopping",Copy + Image,LinkedIn,,,,,,
+2026-08-09,Sunday,OSS Lab,Repost case 33,Repost,LinkedIn,,,,,,
+2026-08-10,Monday,Insider Post,Sponsored Products campaigns can begin appearing off Amazon inside content,Copy + Image,LinkedIn,,,,,,
+2026-08-11,Tuesday,OSS Lab,LinkedIn Post for AMZ Essential #034,Copy + Image,LinkedIn,,,,,,
+2026-08-12,Wednesday,Insider Post,Get Help and Resources is moving to Seller Assistant,Copy + Image,LinkedIn,,,,,,
+2026-08-13,Thursday,Insider Post,Amazon Is Changing What Shoppers See and Read on Product Pages,Copy + Image,LinkedIn,,,,,,
+2026-08-14,Friday,Opinion Post,Amazon’s AI Can Spot Bad Claims. That Doesn’t Mean It Will Flag Them,Copy + Image,LinkedIn,,,,,,
+2026-08-16,Sunday,OSS Lab,Repost case 34,Repost,LinkedIn,,,,,,
+2026-08-17,Monday,Insider Post,Amazon Expands Sponsored Product Video to Desktop Search,Copy + Image,LinkedIn,,,,,,
+2026-08-18,Tuesday,OSS Lab,LinkedIn Post for case #035,Copy + Image,LinkedIn,,,,,,
+2026-08-20,Thursday,Insider Post,Reach more customers with automatically translated product images,Copy + Image,LinkedIn,,,,,,
+2026-08-21,Friday,Insider Post,Sub Same Day Network,Copy + Image,LinkedIn,,,,,,
+2026-08-23,Sunday,OSS Lab,Repost case 35,Repost,LinkedIn,,,,,,
+2026-08-24,Monday,Insider Post,PRIME Air drone,Copy + Image,LinkedIn,,,,,,
+2026-08-25,Tuesday,OSS Lab,LinkedIn Post for case #036,Copy + Image,LinkedIn,,,,,,
+2026-08-26,Wednesday,Insider Post,Boost your sales during the Labor Day Sale,Copy + Image,LinkedIn,,,,,,
+2026-08-27,Thursday,Insider Post,Amazon restores binding arbitration and blocks class-action suits,Copy + Image,LinkedIn,,,,,,
+2026-08-29,Saturday,Insider Post,Amazon is now on Youtube shopping,Copy + Image,LinkedIn,,,,,,
+2026-08-30,Sunday,OSS Lab,Repost case 36,Repost,LinkedIn,,,,,,
+2026-08-31,Monday,React Post,"Send meltable inventory to FBA starting August 31, 2026",Copy + Image,LinkedIn,,,,,,
+2026-09-01,Tuesday,OSS Lab,LinkedIn Post for case #037,Copy + Image,LinkedIn,,,,,,
+2026-09-03,Thursday,Insider Post,Save 35% on fulfillment for TikTok Shop orders,Copy + Image,LinkedIn,,,,,,
+2026-09-05,Saturday,Insider Post,Save time with bulk TRF submission,Copy + Image,LinkedIn,,,,,,
+2026-09-06,Sunday,OSS Lab,Repost case 37,Repost,LinkedIn,,,,,,
+2026-09-07,Monday,Insider Post,Create exclusive deals for Amazon Business customers,Copy + Image,LinkedIn,,,,,,
+2026-09-08,Tuesday,OSS Lab,LinkedIn Post for case #038,Copy + Image,LinkedIn,,,,,,
+2026-09-09,Wednesday,Insider Post,New product quantity variation theme now available,Copy + Image,LinkedIn,,,,,,
+2026-09-11,Friday,Insider Post,Anthropic's new shopping agents are built for brands with their own storefront — Amazon sellers don't have one,Copy + Image,LinkedIn,,,,,,
+2026-09-12,Saturday,Insider Post,Review Account Health updates for FBM offers,Copy + Image,LinkedIn,,,,,,
+2026-09-13,Sunday,OSS Lab,Repost case 38,Repost,LinkedIn,,,,,,
+2026-09-14,Monday,Insider Post,"New Commercial Liability Insurance Requirements effective November 2, 2026",Copy + Image,LinkedIn,,,,,,
+2026-09-15,Tuesday,OSS Lab,LinkedIn Post for case #039,Copy + Image,LinkedIn,,,,,,
+2026-09-17,Thursday,Insider Post,Alexa+ now available to everyone in the US—and free for Prime members,Copy + Image,LinkedIn,,,,,,
+2026-09-18,Friday,Insider Post,Ecommerce Trends Shaping the 2026 Holiday Season,Copy + Image,LinkedIn,,,,,,
+2026-09-20,Sunday,OSS Lab,Repost case 39,Repost,LinkedIn,,,,,,
+2026-09-21,Monday,Insider Post,Product bundles starting January 11,Copy + Image,LinkedIn,,,,,,
+2026-09-22,Tuesday,OSS Lab,LinkedIn Post for AMZ Essential #040,Copy + Image,LinkedIn,,,,,,
+2026-09-23,Wednesday,React Post,Amazon Accelerate / Amazon Quick,Copy + Image,LinkedIn,,,,,,
+2026-09-24,Thursday,React Post,You can now connect your Amazon Seller Central to Claude,Copy + Image,LinkedIn,,,,,,
+2026-09-26,Saturday,React Post,The Most Important Accelerate Seller Assistant Announcements,Copy + Image,LinkedIn,,,,,,
+2026-09-27,Sunday,OSS Lab,Repost case 40,Repost,LinkedIn,,,,,,
+2026-09-28,Monday,Insider Post,Is that message really from Amazon? Just ask Alexa for Shopping,Copy + Image,LinkedIn,,,,,,
+2026-09-29,Tuesday,OSS Lab,LinkedIn Post for case #041,Copy + Image,LinkedIn,,,,,,
+2026-10-01,Thursday,Insider Post,New compliance questions for dangerous goods listings apply October 26,Copy + Image,LinkedIn,,,,,,
+2026-10-02,Friday,Insider Post,Fix one-by-one main image listing issues,Copy + Image,LinkedIn,,,,,,
+2026-10-04,Sunday,OSS Lab,Repost case 41,Repost,LinkedIn,,,,,,
+2026-10-05,Monday,Opinion Post,AmaNord event 2026,Copy + Image,LinkedIn,,,,,,
+2026-10-06,Tuesday,Insider Post,FBA Export expands to new destinations,Copy + Image,LinkedIn,,,,,,
+2026-10-07,Wednesday,OSS Lab,LinkedIn Post for case #042,Copy + Image,LinkedIn,,,,,,
+2026-10-08,Thursday,Insider Post,Seller Assistant Workflows,Copy + Image,LinkedIn,,,,,,
+2026-10-09,Friday,Insider Post,Returns and Recovery Insights: now on new Seller Central,Copy + Image,LinkedIn,,,,,,
+2026-10-10,Saturday,Insider Post,Vanessa's insights - amaNordic,Copy + Image,LinkedIn,,,,,,
+2026-10-11,Sunday,OSS Lab,Repost case 42,Repost,LinkedIn,,,,,,
+2026-10-12,Monday,Insider Post,Amazon announces an all-new family of tablets designed just for kids,Copy + Image,LinkedIn,,,,,,
+2026-10-13,Tuesday,OSS Lab,LinkedIn Post for case #043,Copy + Image,LinkedIn,,,,,,
+2026-10-14,Wednesday,Insider Post,Return reasons now available for FBA Partial Refunds,Copy + Image,LinkedIn,,,,,,
+2026-10-15,Thursday,Insider Post,Store expiration-dated products in Global Warehousing and Distribution,Copy + Image,LinkedIn,,,,,,
+2026-10-16,Friday,Insider Post,Amazon just gave brands a legitimate way to get more reviews,Copy + Image,LinkedIn,,,,,,
+2026-10-18,Sunday,OSS Lab,Repost case 43,Repost,LinkedIn,,,,,,
+2026-10-19,Monday,Insider Post,Submit your Black Friday and Cyber Monday deals before October 20,Copy + Image,LinkedIn,,,,,,
+2026-10-20,Tuesday,OSS Lab,LinkedIn Post for case #044,Copy + Image,LinkedIn,,,,,,
+2026-10-21,Wednesday,Insider Post,Earn the new Business Discount badge to get always-on visibility,Copy + Image,LinkedIn,5467,76,22,6,,
+2026-10-22,Thursday,Opinion Post,Vibe Coding and Adobe case,Copy + Image,LinkedIn,,,,,,
+2026-10-23,Friday,Insider Post,"Amazon blocks AI agents, Walmart rolls out the welcome mat",Copy + Image,LinkedIn,,,,,,
+2026-10-25,Sunday,OSS Lab,Repost case 44,Repost,LinkedIn,,,,,,
+2026-10-26,Monday,Insider Post,Accelerate authentic reviews with Review Requests,Copy + Image,LinkedIn,,,,,,
+2026-10-27,Tuesday,OSS Lab,LinkedIn Post for case #045,Copy + Image,LinkedIn,,,,,,
+2026-10-29,Thursday,React Post,Recaping the 3 best case studies of OSS Lab newsletter,Copy + Image,LinkedIn,,,,,,
+2026-11-01,Sunday,OSS Lab,Repost case 45,Repost,LinkedIn,,,,,,
+2026-11-02,Monday,Insider Post,Amazon Q3 Results,Copy + Image,LinkedIn,,,,,,
+2026-11-03,Tuesday,OSS Lab,LinkedIn Post for case #046,Copy + Image,LinkedIn,,,,,,
+2026-11-05,Thursday,Insider Post,Amazon Variation Update,Copy + Image,LinkedIn,,,,,,
+2026-11-06,Friday,Insider Post,"Text, shop, done: Alexa for Shopping is now just a text away",Copy + Image,LinkedIn,,,,,,
+2026-11-08,Sunday,OSS Lab,Repost case 46,Repost,LinkedIn,,,,,,
+2026-11-09,Monday,Insider Post,Quick Amazon account checklist,Copy + Image,LinkedIn,,,,,,
+2026-11-11,Wednesday,OSS Lab,LinkedIn Post for case #047,Copy + Image,LinkedIn,,,,,,
+2026-11-12,Thursday,Insider Post,2027 Updates to US Referral and Fulfillment by Amazon fees,Copy + Image,LinkedIn,1285,25,26,5,,
+2026-11-13,Friday,Insider Post,Amazon is flagging claims outside Amazon,Copy + Image,LinkedIn,18543,117,35,14,,
+2026-11-14,Saturday,Insider Post,Report intellectual property infringement with AI-powered help Manage Your Brand,Copy + Image,LinkedIn,,,,,,
+2026-11-15,Sunday,OSS Lab,Repost case 47,Repost,LinkedIn,,,,,,
+2026-11-17,Tuesday,OSS Lab,LinkedIn Post for case #048,Copy + Image,LinkedIn,,,,,,
+2026-11-19,Thursday,Insider Post,"New US import rule starts January 5, 2027: Check your importer of record status",Copy + Image,LinkedIn,,,,,,
+2026-11-20,Friday,Insider Post,"Alexa Shopping ""Shop by text""",Copy + Image,LinkedIn,,,,,,
+2026-11-22,Sunday,OSS Lab,Repost case 48,Repost,LinkedIn,,,,,,
+2026-11-23,Monday,Insider Post,TikTok Shop launches a paid premium tier for 1M of its top US shoppers,Copy + Image,LinkedIn,,,,,,
+2026-11-24,Tuesday,OSS Lab,LinkedIn Post for case #049,Copy + Image,LinkedIn,,,,,,
+2026-11-27,Friday,Insider Post,9 visual search features that help you quickly find what you’re looking for on Amazon,Copy + Image,LinkedIn,,,,,,
+2026-11-29,Sunday,OSS Lab,Repost case 49,Repost,LinkedIn,,,,,,
+2026-12-01,Tuesday,OSS Lab,LinkedIn Post for case #050,Copy + Carrousel,LinkedIn,650,17,10,,,
+2026-12-02,Wednesday,React Post,Grace period and clarifications for the product bundling policy,Copy + Image,LinkedIn,1923,29,21,4,,
+2026-12-04,Friday,Opinion Post,Top 2: SmartScout Influencer 100: 2026,Copy + Image,LinkedIn,1113,37,10,1,,
+,,Opinion Post,How to find where an Amazon problem really lives.,Copy,LinkedIn,3000,41,27,3,,
+,,Opinion Post,"I never signed up to chase customers for reviews, now we have to",Copy,LinkedIn,3554,28,17,1,,
+,,Insider Post,"Apparently, copying software is a weekend hobby now.",Poll,LinkedIn,2301,17,8,,,
+,,,Alexa for Shopping reached 400 million+ customers.,Poll,LinkedIn,1756,8,7,1,,
