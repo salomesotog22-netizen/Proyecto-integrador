@@ -243,7 +243,7 @@ with tab1:
     pivot_heat = df_li.pivot_table(index='content_type', columns='weekday', values='engagement_rate', aggfunc='mean')
     cols_presentes = [d for d in orden_dias if d in pivot_heat.columns]
     pivot_heat = pivot_heat[cols_presentes]
-    texto_heat = pivot_heat.applymap(lambda v: f"{v:.2f}%" if pd.notna(v) else "-")
+    texto_heat = pivot_heat.map(lambda v: f"{v:.2f}%" if pd.notna(v) else "-")
 
     fig3 = go.Figure(data=go.Heatmap(
         z=pivot_heat.values,
