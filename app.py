@@ -43,13 +43,14 @@ st.markdown("""
         color: #4A5568;
         margin-top: 2px;
     }
-    .rule-box {
-        background-color: #EBF3FA;
-        border: 1px solid #90CDF4;
-        border-radius: 8px;
-        padding: 15px;
-        height: 100%;
-    }
+.rule-box {
+    background-color: #EBF3FA;
+    color: #1A365D;
+    border: 1px solid #90CDF4;
+    border-radius: 8px;
+    padding: 15px;
+    height: 100%;
+}
     </style>
 """, unsafe_allow_html=True)
 
